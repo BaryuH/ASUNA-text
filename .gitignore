@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+/data/raw_images/
+/data/clips/
+/data/audio/
+/data/checks/
+/data/models/
+/data/embeddings/
+/data/.asuna-collection-pending
+.DS_Store

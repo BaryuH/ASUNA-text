@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f4">
+  <title>ASUNA | Tìm kiếm hình ảnh</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="/" aria-label="ASUNA, trang chủ">ASUNA<span>.</span></a>
+    <span class="header-label">TEXT-TO-IMAGE RETRIEVAL</span>
+  </header>
+
+  <main class="page">
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">TÌM KIẾM BẰNG NGÔN NGỮ TỰ NHIÊN</p>
+      <h1 id="page-title">Tìm một khoảnh khắc<br><span>qua lời bạn kể.</span></h1>
+      <p class="intro-copy">Tìm theo tên tư thế, kênh hoặc ghi chú của khung hình bằng tiếng Việt hoặc tiếng Anh. Kết quả dựa trên metadata, không phân tích trực tiếp nội dung ảnh.</p>
+
+      <form id="search-form" class="search-form" role="search">
+        <label for="query">Nội dung tìm kiếm</label>
+        <div class="search-box">
+          <span class="search-icon" aria-hidden="true"></span>
+          <input id="query" name="query" type="search" placeholder="Ví dụ: tư thế chiến binh" autocomplete="off" required>
+          <button id="search-button" type="submit">Tìm kiếm <span aria-hidden="true">↗</span></button>
+        </div>
+        <p class="search-hint">Tìm theo ý nghĩa và từ khóa, kết hợp bằng Reciprocal Rank Fusion.</p>
+      </form>
+    </section>
+
+    <section class="results-section" aria-labelledby="results-title" aria-busy="false" id="results-section">
+      <div class="section-heading">
+        <div><p class="section-kicker">THƯ VIỆN HÌNH ẢNH</p><h2 id="results-title">Kết quả tìm kiếm</h2></div>
+        <span id="result-count" class="result-count"></span>
+      </div>
+      <div id="status" class="status" role="status" aria-live="polite">
+        <span class="status-mark" aria-hidden="true">⌕</span>
+        <p class="status-title">Bắt đầu bằng một mô tả</p>
+        <p>Nhập nội dung ở trên để tìm những khung hình phù hợp trong bộ dữ liệu.</p>
+      </div>
+      <div id="results" class="results-grid"></div>
+    </section>
+  </main>
+  <footer class="site-footer"><span>ASUNA <span class="footer-dot">.</span> TEXT SEARCH</span><span>Tìm kiếm từ ngữ đến hình ảnh</span></footer>
+</body>
+</html>
