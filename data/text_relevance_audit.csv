@@ -1,0 +1,501 @@
+query_id,image_id,relevant,ambiguous,rationale
+Q01,P01_01,1,0,front knee bent and rear leg extended with arms overhead
+Q01,P01_02,0,1,arms overhead and front knee bent; rear lower leg cropped
+Q01,P01_03,0,1,arms overhead and feet staggered; knee angles obscured by frontal view and clothing
+Q01,P01_04,1,0,front knee bent and rear leg straight with arms overhead
+Q01,P01_05,0,1,arms overhead and staggered feet; knee angles unclear through dark clothing
+Q01,P02_01,0,0,wide stance with one knee bent and arms spread horizontally; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P02_02,0,0,arms spread and front knee bent; lower legs cropped; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P02_03,0,0,wide stance with front knee bent and rear leg straight; arms spread; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P02_04,0,0,staggered stance and one arm toward camera; far arm and knee alignment obscured; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P02_05,0,0,wide stance with one knee bent and arms spread horizontally; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P03_01,0,0,chest raised from prone position with hands down and elbows bent; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P03_02,0,0,chest raised with legs extended and hands down; elbows slightly bent; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P03_03,0,0,chest raised on straight arms with legs extended behind; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P03_04,0,0,chest raised on straight arms with legs extended behind; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P03_05,0,0,chest raised with legs behind and arms extended to floor; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P04_01,0,0,chest raised on straight arms with legs extended behind; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P04_02,0,0,chest raised on straight arms with legs extended behind; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P04_03,0,0,chest raised on straight arms with legs behind; knees somewhat flexed; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P04_04,0,0,chest raised on straight arms with legs extended behind; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P04_05,0,0,chest raised on straight arms with legs extended behind; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P05_01,0,0,hands and feet on floor with hips high in an inverted V; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P05_02,0,0,hands and feet on floor with hips high in an inverted V; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P05_03,0,0,hands and feet on floor with hips high in an inverted V; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P05_04,0,0,hands and feet on floor with hips high in an inverted V; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P05_05,0,0,hands and feet on floor with hips high in an inverted V; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P06_01,0,0,body extended above floor on straight arms and toes; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P06_02,0,0,body extended above floor on straight arms and toes; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P06_03,0,0,body extended above floor on straight arms and toes; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P06_04,0,0,body extended above floor on straight arms and toes; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P06_05,0,0,body extended above floor on straight arms and toes; far limbs overlap; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P07_01,0,0,upright on one leg with other knee outward and foot against leg; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P07_02,0,0,upright on one leg with other knee outward and foot against leg; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P07_03,0,0,upright on one leg with other knee outward and foot against leg; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P07_04,0,0,upright on one leg with other knee outward and foot against leg; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P07_05,0,0,raised foot against standing leg and knee outward; standing foot cropped; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P08_01,0,0,upright with both feet down and body vertically aligned; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P08_02,0,0,upright with both feet down and body vertically aligned; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P08_03,0,0,upright body with legs together; feet covered by graphic; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P08_04,0,0,upright with both feet down and body vertically aligned; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P08_05,0,0,upright with both feet down and body vertically aligned; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P09_01,0,0,side bend with one arm raised and hand near leg; leg spread hidden by viewing angle; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P09_02,0,0,straight spread legs with side bend and hand toward shin; other arm raised; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P09_03,0,0,straight spread legs with side bend and hand toward shin; other arm raised; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P09_04,0,0,straight spread legs with side bend and hand reaching past shin; other arm raised; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P09_05,0,0,straight spread legs with side bend and hand toward shin; other arm raised; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P10_01,0,0,kneeling with hips back and torso folded toward floor; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P10_02,0,0,kneeling with hips back and torso folded toward floor; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P10_03,0,0,kneeling with hips back and torso folded toward floor; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P10_04,0,0,kneeling with hips back and torso folded toward floor; no clearly visible bent-front and extended-rear overhead lunge
+Q01,P10_05,0,0,kneeling with hips back and torso folded toward floor; no clearly visible bent-front and extended-rear overhead lunge
+Q02,P01_01,0,0,front knee bent and rear leg extended with arms overhead; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P01_02,0,0,arms overhead and front knee bent; rear lower leg cropped; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P01_03,0,0,arms overhead and feet staggered; knee angles obscured by frontal view and clothing; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P01_04,0,0,front knee bent and rear leg straight with arms overhead; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P01_05,0,0,arms overhead and staggered feet; knee angles unclear through dark clothing; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P02_01,1,0,wide stance with one knee bent and arms spread horizontally
+Q02,P02_02,0,1,arms spread and front knee bent; lower legs cropped
+Q02,P02_03,1,0,wide stance with front knee bent and rear leg straight; arms spread
+Q02,P02_04,0,1,staggered stance and one arm toward camera; far arm and knee alignment obscured
+Q02,P02_05,1,0,wide stance with one knee bent and arms spread horizontally
+Q02,P03_01,0,0,chest raised from prone position with hands down and elbows bent; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P03_02,0,0,chest raised with legs extended and hands down; elbows slightly bent; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P03_03,0,0,chest raised on straight arms with legs extended behind; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P03_04,0,0,chest raised on straight arms with legs extended behind; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P03_05,0,0,chest raised with legs behind and arms extended to floor; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P04_01,0,0,chest raised on straight arms with legs extended behind; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P04_02,0,0,chest raised on straight arms with legs extended behind; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P04_03,0,0,chest raised on straight arms with legs behind; knees somewhat flexed; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P04_04,0,0,chest raised on straight arms with legs extended behind; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P04_05,0,0,chest raised on straight arms with legs extended behind; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P05_01,0,0,hands and feet on floor with hips high in an inverted V; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P05_02,0,0,hands and feet on floor with hips high in an inverted V; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P05_03,0,0,hands and feet on floor with hips high in an inverted V; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P05_04,0,0,hands and feet on floor with hips high in an inverted V; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P05_05,0,0,hands and feet on floor with hips high in an inverted V; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P06_01,0,0,body extended above floor on straight arms and toes; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P06_02,0,0,body extended above floor on straight arms and toes; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P06_03,0,0,body extended above floor on straight arms and toes; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P06_04,0,0,body extended above floor on straight arms and toes; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P06_05,0,0,body extended above floor on straight arms and toes; far limbs overlap; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P07_01,0,0,upright on one leg with other knee outward and foot against leg; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P07_02,0,0,upright on one leg with other knee outward and foot against leg; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P07_03,0,0,upright on one leg with other knee outward and foot against leg; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P07_04,0,0,upright on one leg with other knee outward and foot against leg; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P07_05,0,0,raised foot against standing leg and knee outward; standing foot cropped; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P08_01,0,0,upright with both feet down and body vertically aligned; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P08_02,0,0,upright with both feet down and body vertically aligned; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P08_03,0,0,upright body with legs together; feet covered by graphic; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P08_04,0,0,upright with both feet down and body vertically aligned; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P08_05,0,0,upright with both feet down and body vertically aligned; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P09_01,0,0,side bend with one arm raised and hand near leg; leg spread hidden by viewing angle; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P09_02,0,0,straight spread legs with side bend and hand toward shin; other arm raised; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P09_03,0,0,straight spread legs with side bend and hand toward shin; other arm raised; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P09_04,0,0,straight spread legs with side bend and hand reaching past shin; other arm raised; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P09_05,0,0,straight spread legs with side bend and hand toward shin; other arm raised; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P10_01,0,0,kneeling with hips back and torso folded toward floor; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P10_02,0,0,kneeling with hips back and torso folded toward floor; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P10_03,0,0,kneeling with hips back and torso folded toward floor; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P10_04,0,0,kneeling with hips back and torso folded toward floor; no clearly visible straight-back-leg lunge with both arms sideways
+Q02,P10_05,0,0,kneeling with hips back and torso folded toward floor; no clearly visible straight-back-leg lunge with both arms sideways
+Q03,P01_01,0,0,front knee bent and rear leg extended with arms overhead; no prone chest-up hand-supported backbend
+Q03,P01_02,0,0,arms overhead and front knee bent; rear lower leg cropped; no prone chest-up hand-supported backbend
+Q03,P01_03,0,0,arms overhead and feet staggered; knee angles obscured by frontal view and clothing; no prone chest-up hand-supported backbend
+Q03,P01_04,0,0,front knee bent and rear leg straight with arms overhead; no prone chest-up hand-supported backbend
+Q03,P01_05,0,0,arms overhead and staggered feet; knee angles unclear through dark clothing; no prone chest-up hand-supported backbend
+Q03,P02_01,0,0,wide stance with one knee bent and arms spread horizontally; no prone chest-up hand-supported backbend
+Q03,P02_02,0,0,arms spread and front knee bent; lower legs cropped; no prone chest-up hand-supported backbend
+Q03,P02_03,0,0,wide stance with front knee bent and rear leg straight; arms spread; no prone chest-up hand-supported backbend
+Q03,P02_04,0,0,staggered stance and one arm toward camera; far arm and knee alignment obscured; no prone chest-up hand-supported backbend
+Q03,P02_05,0,0,wide stance with one knee bent and arms spread horizontally; no prone chest-up hand-supported backbend
+Q03,P03_01,1,0,chest raised from prone position with hands down and elbows bent
+Q03,P03_02,1,0,chest raised with legs extended and hands down; elbows slightly bent
+Q03,P03_03,1,0,chest raised on straight arms with legs extended behind
+Q03,P03_04,1,0,chest raised on straight arms with legs extended behind
+Q03,P03_05,1,0,chest raised with legs behind and arms extended to floor
+Q03,P04_01,1,0,chest raised on straight arms with legs extended behind
+Q03,P04_02,1,0,chest raised on straight arms with legs extended behind
+Q03,P04_03,1,1,chest raised on straight arms with legs behind; knees somewhat flexed
+Q03,P04_04,1,0,chest raised on straight arms with legs extended behind
+Q03,P04_05,1,0,chest raised on straight arms with legs extended behind
+Q03,P05_01,0,0,hands and feet on floor with hips high in an inverted V; no prone chest-up hand-supported backbend
+Q03,P05_02,0,0,hands and feet on floor with hips high in an inverted V; no prone chest-up hand-supported backbend
+Q03,P05_03,0,0,hands and feet on floor with hips high in an inverted V; no prone chest-up hand-supported backbend
+Q03,P05_04,0,0,hands and feet on floor with hips high in an inverted V; no prone chest-up hand-supported backbend
+Q03,P05_05,0,0,hands and feet on floor with hips high in an inverted V; no prone chest-up hand-supported backbend
+Q03,P06_01,0,0,body extended above floor on straight arms and toes; no prone chest-up hand-supported backbend
+Q03,P06_02,0,0,body extended above floor on straight arms and toes; no prone chest-up hand-supported backbend
+Q03,P06_03,0,0,body extended above floor on straight arms and toes; no prone chest-up hand-supported backbend
+Q03,P06_04,0,0,body extended above floor on straight arms and toes; no prone chest-up hand-supported backbend
+Q03,P06_05,0,0,body extended above floor on straight arms and toes; far limbs overlap; no prone chest-up hand-supported backbend
+Q03,P07_01,0,0,upright on one leg with other knee outward and foot against leg; no prone chest-up hand-supported backbend
+Q03,P07_02,0,0,upright on one leg with other knee outward and foot against leg; no prone chest-up hand-supported backbend
+Q03,P07_03,0,0,upright on one leg with other knee outward and foot against leg; no prone chest-up hand-supported backbend
+Q03,P07_04,0,0,upright on one leg with other knee outward and foot against leg; no prone chest-up hand-supported backbend
+Q03,P07_05,0,0,raised foot against standing leg and knee outward; standing foot cropped; no prone chest-up hand-supported backbend
+Q03,P08_01,0,0,upright with both feet down and body vertically aligned; no prone chest-up hand-supported backbend
+Q03,P08_02,0,0,upright with both feet down and body vertically aligned; no prone chest-up hand-supported backbend
+Q03,P08_03,0,0,upright body with legs together; feet covered by graphic; no prone chest-up hand-supported backbend
+Q03,P08_04,0,0,upright with both feet down and body vertically aligned; no prone chest-up hand-supported backbend
+Q03,P08_05,0,0,upright with both feet down and body vertically aligned; no prone chest-up hand-supported backbend
+Q03,P09_01,0,0,side bend with one arm raised and hand near leg; leg spread hidden by viewing angle; no prone chest-up hand-supported backbend
+Q03,P09_02,0,0,straight spread legs with side bend and hand toward shin; other arm raised; no prone chest-up hand-supported backbend
+Q03,P09_03,0,0,straight spread legs with side bend and hand toward shin; other arm raised; no prone chest-up hand-supported backbend
+Q03,P09_04,0,0,straight spread legs with side bend and hand reaching past shin; other arm raised; no prone chest-up hand-supported backbend
+Q03,P09_05,0,0,straight spread legs with side bend and hand toward shin; other arm raised; no prone chest-up hand-supported backbend
+Q03,P10_01,0,0,kneeling with hips back and torso folded toward floor; no prone chest-up hand-supported backbend
+Q03,P10_02,0,0,kneeling with hips back and torso folded toward floor; no prone chest-up hand-supported backbend
+Q03,P10_03,0,0,kneeling with hips back and torso folded toward floor; no prone chest-up hand-supported backbend
+Q03,P10_04,0,0,kneeling with hips back and torso folded toward floor; no prone chest-up hand-supported backbend
+Q03,P10_05,0,0,kneeling with hips back and torso folded toward floor; no prone chest-up hand-supported backbend
+Q04,P01_01,0,0,front knee bent and rear leg extended with arms overhead; no straight-arm chest-up backbend
+Q04,P01_02,0,0,arms overhead and front knee bent; rear lower leg cropped; no straight-arm chest-up backbend
+Q04,P01_03,0,0,arms overhead and feet staggered; knee angles obscured by frontal view and clothing; no straight-arm chest-up backbend
+Q04,P01_04,0,0,front knee bent and rear leg straight with arms overhead; no straight-arm chest-up backbend
+Q04,P01_05,0,0,arms overhead and staggered feet; knee angles unclear through dark clothing; no straight-arm chest-up backbend
+Q04,P02_01,0,0,wide stance with one knee bent and arms spread horizontally; no straight-arm chest-up backbend
+Q04,P02_02,0,0,arms spread and front knee bent; lower legs cropped; no straight-arm chest-up backbend
+Q04,P02_03,0,0,wide stance with front knee bent and rear leg straight; arms spread; no straight-arm chest-up backbend
+Q04,P02_04,0,0,staggered stance and one arm toward camera; far arm and knee alignment obscured; no straight-arm chest-up backbend
+Q04,P02_05,0,0,wide stance with one knee bent and arms spread horizontally; no straight-arm chest-up backbend
+Q04,P03_01,0,0,chest raised from prone position with hands down and elbows bent; no straight-arm chest-up backbend
+Q04,P03_02,0,0,chest raised with legs extended and hands down; elbows slightly bent; no straight-arm chest-up backbend
+Q04,P03_03,1,0,chest raised on straight arms with legs extended behind
+Q04,P03_04,1,0,chest raised on straight arms with legs extended behind
+Q04,P03_05,1,0,chest raised with legs behind and arms extended to floor
+Q04,P04_01,1,0,chest raised on straight arms with legs extended behind
+Q04,P04_02,1,0,chest raised on straight arms with legs extended behind
+Q04,P04_03,1,1,chest raised on straight arms with legs behind; knees somewhat flexed
+Q04,P04_04,1,0,chest raised on straight arms with legs extended behind
+Q04,P04_05,1,0,chest raised on straight arms with legs extended behind
+Q04,P05_01,0,0,hands and feet on floor with hips high in an inverted V; no straight-arm chest-up backbend
+Q04,P05_02,0,0,hands and feet on floor with hips high in an inverted V; no straight-arm chest-up backbend
+Q04,P05_03,0,0,hands and feet on floor with hips high in an inverted V; no straight-arm chest-up backbend
+Q04,P05_04,0,0,hands and feet on floor with hips high in an inverted V; no straight-arm chest-up backbend
+Q04,P05_05,0,0,hands and feet on floor with hips high in an inverted V; no straight-arm chest-up backbend
+Q04,P06_01,0,0,body extended above floor on straight arms and toes; no straight-arm chest-up backbend
+Q04,P06_02,0,0,body extended above floor on straight arms and toes; no straight-arm chest-up backbend
+Q04,P06_03,0,0,body extended above floor on straight arms and toes; no straight-arm chest-up backbend
+Q04,P06_04,0,0,body extended above floor on straight arms and toes; no straight-arm chest-up backbend
+Q04,P06_05,0,0,body extended above floor on straight arms and toes; far limbs overlap; no straight-arm chest-up backbend
+Q04,P07_01,0,0,upright on one leg with other knee outward and foot against leg; no straight-arm chest-up backbend
+Q04,P07_02,0,0,upright on one leg with other knee outward and foot against leg; no straight-arm chest-up backbend
+Q04,P07_03,0,0,upright on one leg with other knee outward and foot against leg; no straight-arm chest-up backbend
+Q04,P07_04,0,0,upright on one leg with other knee outward and foot against leg; no straight-arm chest-up backbend
+Q04,P07_05,0,0,raised foot against standing leg and knee outward; standing foot cropped; no straight-arm chest-up backbend
+Q04,P08_01,0,0,upright with both feet down and body vertically aligned; no straight-arm chest-up backbend
+Q04,P08_02,0,0,upright with both feet down and body vertically aligned; no straight-arm chest-up backbend
+Q04,P08_03,0,0,upright body with legs together; feet covered by graphic; no straight-arm chest-up backbend
+Q04,P08_04,0,0,upright with both feet down and body vertically aligned; no straight-arm chest-up backbend
+Q04,P08_05,0,0,upright with both feet down and body vertically aligned; no straight-arm chest-up backbend
+Q04,P09_01,0,0,side bend with one arm raised and hand near leg; leg spread hidden by viewing angle; no straight-arm chest-up backbend
+Q04,P09_02,0,0,straight spread legs with side bend and hand toward shin; other arm raised; no straight-arm chest-up backbend
+Q04,P09_03,0,0,straight spread legs with side bend and hand toward shin; other arm raised; no straight-arm chest-up backbend
+Q04,P09_04,0,0,straight spread legs with side bend and hand reaching past shin; other arm raised; no straight-arm chest-up backbend
+Q04,P09_05,0,0,straight spread legs with side bend and hand toward shin; other arm raised; no straight-arm chest-up backbend
+Q04,P10_01,0,0,kneeling with hips back and torso folded toward floor; no straight-arm chest-up backbend
+Q04,P10_02,0,0,kneeling with hips back and torso folded toward floor; no straight-arm chest-up backbend
+Q04,P10_03,0,0,kneeling with hips back and torso folded toward floor; no straight-arm chest-up backbend
+Q04,P10_04,0,0,kneeling with hips back and torso folded toward floor; no straight-arm chest-up backbend
+Q04,P10_05,0,0,kneeling with hips back and torso folded toward floor; no straight-arm chest-up backbend
+Q05,P01_01,0,0,front knee bent and rear leg extended with arms overhead; no hands-and-feet inverted V
+Q05,P01_02,0,0,arms overhead and front knee bent; rear lower leg cropped; no hands-and-feet inverted V
+Q05,P01_03,0,0,arms overhead and feet staggered; knee angles obscured by frontal view and clothing; no hands-and-feet inverted V
+Q05,P01_04,0,0,front knee bent and rear leg straight with arms overhead; no hands-and-feet inverted V
+Q05,P01_05,0,0,arms overhead and staggered feet; knee angles unclear through dark clothing; no hands-and-feet inverted V
+Q05,P02_01,0,0,wide stance with one knee bent and arms spread horizontally; no hands-and-feet inverted V
+Q05,P02_02,0,0,arms spread and front knee bent; lower legs cropped; no hands-and-feet inverted V
+Q05,P02_03,0,0,wide stance with front knee bent and rear leg straight; arms spread; no hands-and-feet inverted V
+Q05,P02_04,0,0,staggered stance and one arm toward camera; far arm and knee alignment obscured; no hands-and-feet inverted V
+Q05,P02_05,0,0,wide stance with one knee bent and arms spread horizontally; no hands-and-feet inverted V
+Q05,P03_01,0,0,chest raised from prone position with hands down and elbows bent; no hands-and-feet inverted V
+Q05,P03_02,0,0,chest raised with legs extended and hands down; elbows slightly bent; no hands-and-feet inverted V
+Q05,P03_03,0,0,chest raised on straight arms with legs extended behind; no hands-and-feet inverted V
+Q05,P03_04,0,0,chest raised on straight arms with legs extended behind; no hands-and-feet inverted V
+Q05,P03_05,0,0,chest raised with legs behind and arms extended to floor; no hands-and-feet inverted V
+Q05,P04_01,0,0,chest raised on straight arms with legs extended behind; no hands-and-feet inverted V
+Q05,P04_02,0,0,chest raised on straight arms with legs extended behind; no hands-and-feet inverted V
+Q05,P04_03,0,0,chest raised on straight arms with legs behind; knees somewhat flexed; no hands-and-feet inverted V
+Q05,P04_04,0,0,chest raised on straight arms with legs extended behind; no hands-and-feet inverted V
+Q05,P04_05,0,0,chest raised on straight arms with legs extended behind; no hands-and-feet inverted V
+Q05,P05_01,1,0,hands and feet on floor with hips high in an inverted V
+Q05,P05_02,1,0,hands and feet on floor with hips high in an inverted V
+Q05,P05_03,1,0,hands and feet on floor with hips high in an inverted V
+Q05,P05_04,1,0,hands and feet on floor with hips high in an inverted V
+Q05,P05_05,1,0,hands and feet on floor with hips high in an inverted V
+Q05,P06_01,0,0,body extended above floor on straight arms and toes; no hands-and-feet inverted V
+Q05,P06_02,0,0,body extended above floor on straight arms and toes; no hands-and-feet inverted V
+Q05,P06_03,0,0,body extended above floor on straight arms and toes; no hands-and-feet inverted V
+Q05,P06_04,0,0,body extended above floor on straight arms and toes; no hands-and-feet inverted V
+Q05,P06_05,0,0,body extended above floor on straight arms and toes; far limbs overlap; no hands-and-feet inverted V
+Q05,P07_01,0,0,upright on one leg with other knee outward and foot against leg; no hands-and-feet inverted V
+Q05,P07_02,0,0,upright on one leg with other knee outward and foot against leg; no hands-and-feet inverted V
+Q05,P07_03,0,0,upright on one leg with other knee outward and foot against leg; no hands-and-feet inverted V
+Q05,P07_04,0,0,upright on one leg with other knee outward and foot against leg; no hands-and-feet inverted V
+Q05,P07_05,0,0,raised foot against standing leg and knee outward; standing foot cropped; no hands-and-feet inverted V
+Q05,P08_01,0,0,upright with both feet down and body vertically aligned; no hands-and-feet inverted V
+Q05,P08_02,0,0,upright with both feet down and body vertically aligned; no hands-and-feet inverted V
+Q05,P08_03,0,0,upright body with legs together; feet covered by graphic; no hands-and-feet inverted V
+Q05,P08_04,0,0,upright with both feet down and body vertically aligned; no hands-and-feet inverted V
+Q05,P08_05,0,0,upright with both feet down and body vertically aligned; no hands-and-feet inverted V
+Q05,P09_01,0,0,side bend with one arm raised and hand near leg; leg spread hidden by viewing angle; no hands-and-feet inverted V
+Q05,P09_02,0,0,straight spread legs with side bend and hand toward shin; other arm raised; no hands-and-feet inverted V
+Q05,P09_03,0,0,straight spread legs with side bend and hand toward shin; other arm raised; no hands-and-feet inverted V
+Q05,P09_04,0,0,straight spread legs with side bend and hand reaching past shin; other arm raised; no hands-and-feet inverted V
+Q05,P09_05,0,0,straight spread legs with side bend and hand toward shin; other arm raised; no hands-and-feet inverted V
+Q05,P10_01,0,0,kneeling with hips back and torso folded toward floor; no hands-and-feet inverted V
+Q05,P10_02,0,0,kneeling with hips back and torso folded toward floor; no hands-and-feet inverted V
+Q05,P10_03,0,0,kneeling with hips back and torso folded toward floor; no hands-and-feet inverted V
+Q05,P10_04,0,0,kneeling with hips back and torso folded toward floor; no hands-and-feet inverted V
+Q05,P10_05,0,0,kneeling with hips back and torso folded toward floor; no hands-and-feet inverted V
+Q06,P01_01,0,0,front knee bent and rear leg extended with arms overhead; no straight-arm toe-supported body line
+Q06,P01_02,0,0,arms overhead and front knee bent; rear lower leg cropped; no straight-arm toe-supported body line
+Q06,P01_03,0,0,arms overhead and feet staggered; knee angles obscured by frontal view and clothing; no straight-arm toe-supported body line
+Q06,P01_04,0,0,front knee bent and rear leg straight with arms overhead; no straight-arm toe-supported body line
+Q06,P01_05,0,0,arms overhead and staggered feet; knee angles unclear through dark clothing; no straight-arm toe-supported body line
+Q06,P02_01,0,0,wide stance with one knee bent and arms spread horizontally; no straight-arm toe-supported body line
+Q06,P02_02,0,0,arms spread and front knee bent; lower legs cropped; no straight-arm toe-supported body line
+Q06,P02_03,0,0,wide stance with front knee bent and rear leg straight; arms spread; no straight-arm toe-supported body line
+Q06,P02_04,0,0,staggered stance and one arm toward camera; far arm and knee alignment obscured; no straight-arm toe-supported body line
+Q06,P02_05,0,0,wide stance with one knee bent and arms spread horizontally; no straight-arm toe-supported body line
+Q06,P03_01,0,0,chest raised from prone position with hands down and elbows bent; no straight-arm toe-supported body line
+Q06,P03_02,0,0,chest raised with legs extended and hands down; elbows slightly bent; no straight-arm toe-supported body line
+Q06,P03_03,0,0,chest raised on straight arms with legs extended behind; no straight-arm toe-supported body line
+Q06,P03_04,0,0,chest raised on straight arms with legs extended behind; no straight-arm toe-supported body line
+Q06,P03_05,0,0,chest raised with legs behind and arms extended to floor; no straight-arm toe-supported body line
+Q06,P04_01,0,0,chest raised on straight arms with legs extended behind; no straight-arm toe-supported body line
+Q06,P04_02,0,0,chest raised on straight arms with legs extended behind; no straight-arm toe-supported body line
+Q06,P04_03,0,0,chest raised on straight arms with legs behind; knees somewhat flexed; no straight-arm toe-supported body line
+Q06,P04_04,0,0,chest raised on straight arms with legs extended behind; no straight-arm toe-supported body line
+Q06,P04_05,0,0,chest raised on straight arms with legs extended behind; no straight-arm toe-supported body line
+Q06,P05_01,0,0,hands and feet on floor with hips high in an inverted V; no straight-arm toe-supported body line
+Q06,P05_02,0,0,hands and feet on floor with hips high in an inverted V; no straight-arm toe-supported body line
+Q06,P05_03,0,0,hands and feet on floor with hips high in an inverted V; no straight-arm toe-supported body line
+Q06,P05_04,0,0,hands and feet on floor with hips high in an inverted V; no straight-arm toe-supported body line
+Q06,P05_05,0,0,hands and feet on floor with hips high in an inverted V; no straight-arm toe-supported body line
+Q06,P06_01,1,0,body extended above floor on straight arms and toes
+Q06,P06_02,1,0,body extended above floor on straight arms and toes
+Q06,P06_03,1,0,body extended above floor on straight arms and toes
+Q06,P06_04,1,0,body extended above floor on straight arms and toes
+Q06,P06_05,1,1,body extended above floor on straight arms and toes; far limbs overlap
+Q06,P07_01,0,0,upright on one leg with other knee outward and foot against leg; no straight-arm toe-supported body line
+Q06,P07_02,0,0,upright on one leg with other knee outward and foot against leg; no straight-arm toe-supported body line
+Q06,P07_03,0,0,upright on one leg with other knee outward and foot against leg; no straight-arm toe-supported body line
+Q06,P07_04,0,0,upright on one leg with other knee outward and foot against leg; no straight-arm toe-supported body line
+Q06,P07_05,0,0,raised foot against standing leg and knee outward; standing foot cropped; no straight-arm toe-supported body line
+Q06,P08_01,0,0,upright with both feet down and body vertically aligned; no straight-arm toe-supported body line
+Q06,P08_02,0,0,upright with both feet down and body vertically aligned; no straight-arm toe-supported body line
+Q06,P08_03,0,0,upright body with legs together; feet covered by graphic; no straight-arm toe-supported body line
+Q06,P08_04,0,0,upright with both feet down and body vertically aligned; no straight-arm toe-supported body line
+Q06,P08_05,0,0,upright with both feet down and body vertically aligned; no straight-arm toe-supported body line
+Q06,P09_01,0,0,side bend with one arm raised and hand near leg; leg spread hidden by viewing angle; no straight-arm toe-supported body line
+Q06,P09_02,0,0,straight spread legs with side bend and hand toward shin; other arm raised; no straight-arm toe-supported body line
+Q06,P09_03,0,0,straight spread legs with side bend and hand toward shin; other arm raised; no straight-arm toe-supported body line
+Q06,P09_04,0,0,straight spread legs with side bend and hand reaching past shin; other arm raised; no straight-arm toe-supported body line
+Q06,P09_05,0,0,straight spread legs with side bend and hand toward shin; other arm raised; no straight-arm toe-supported body line
+Q06,P10_01,0,0,kneeling with hips back and torso folded toward floor; no straight-arm toe-supported body line
+Q06,P10_02,0,0,kneeling with hips back and torso folded toward floor; no straight-arm toe-supported body line
+Q06,P10_03,0,0,kneeling with hips back and torso folded toward floor; no straight-arm toe-supported body line
+Q06,P10_04,0,0,kneeling with hips back and torso folded toward floor; no straight-arm toe-supported body line
+Q06,P10_05,0,0,kneeling with hips back and torso folded toward floor; no straight-arm toe-supported body line
+Q07,P01_01,0,0,front knee bent and rear leg extended with arms overhead; no one-leg balance with raised foot against leg
+Q07,P01_02,0,0,arms overhead and front knee bent; rear lower leg cropped; no one-leg balance with raised foot against leg
+Q07,P01_03,0,0,arms overhead and feet staggered; knee angles obscured by frontal view and clothing; no one-leg balance with raised foot against leg
+Q07,P01_04,0,0,front knee bent and rear leg straight with arms overhead; no one-leg balance with raised foot against leg
+Q07,P01_05,0,0,arms overhead and staggered feet; knee angles unclear through dark clothing; no one-leg balance with raised foot against leg
+Q07,P02_01,0,0,wide stance with one knee bent and arms spread horizontally; no one-leg balance with raised foot against leg
+Q07,P02_02,0,0,arms spread and front knee bent; lower legs cropped; no one-leg balance with raised foot against leg
+Q07,P02_03,0,0,wide stance with front knee bent and rear leg straight; arms spread; no one-leg balance with raised foot against leg
+Q07,P02_04,0,0,staggered stance and one arm toward camera; far arm and knee alignment obscured; no one-leg balance with raised foot against leg
+Q07,P02_05,0,0,wide stance with one knee bent and arms spread horizontally; no one-leg balance with raised foot against leg
+Q07,P03_01,0,0,chest raised from prone position with hands down and elbows bent; no one-leg balance with raised foot against leg
+Q07,P03_02,0,0,chest raised with legs extended and hands down; elbows slightly bent; no one-leg balance with raised foot against leg
+Q07,P03_03,0,0,chest raised on straight arms with legs extended behind; no one-leg balance with raised foot against leg
+Q07,P03_04,0,0,chest raised on straight arms with legs extended behind; no one-leg balance with raised foot against leg
+Q07,P03_05,0,0,chest raised with legs behind and arms extended to floor; no one-leg balance with raised foot against leg
+Q07,P04_01,0,0,chest raised on straight arms with legs extended behind; no one-leg balance with raised foot against leg
+Q07,P04_02,0,0,chest raised on straight arms with legs extended behind; no one-leg balance with raised foot against leg
+Q07,P04_03,0,0,chest raised on straight arms with legs behind; knees somewhat flexed; no one-leg balance with raised foot against leg
+Q07,P04_04,0,0,chest raised on straight arms with legs extended behind; no one-leg balance with raised foot against leg
+Q07,P04_05,0,0,chest raised on straight arms with legs extended behind; no one-leg balance with raised foot against leg
+Q07,P05_01,0,0,hands and feet on floor with hips high in an inverted V; no one-leg balance with raised foot against leg
+Q07,P05_02,0,0,hands and feet on floor with hips high in an inverted V; no one-leg balance with raised foot against leg
+Q07,P05_03,0,0,hands and feet on floor with hips high in an inverted V; no one-leg balance with raised foot against leg
+Q07,P05_04,0,0,hands and feet on floor with hips high in an inverted V; no one-leg balance with raised foot against leg
+Q07,P05_05,0,0,hands and feet on floor with hips high in an inverted V; no one-leg balance with raised foot against leg
+Q07,P06_01,0,0,body extended above floor on straight arms and toes; no one-leg balance with raised foot against leg
+Q07,P06_02,0,0,body extended above floor on straight arms and toes; no one-leg balance with raised foot against leg
+Q07,P06_03,0,0,body extended above floor on straight arms and toes; no one-leg balance with raised foot against leg
+Q07,P06_04,0,0,body extended above floor on straight arms and toes; no one-leg balance with raised foot against leg
+Q07,P06_05,0,0,body extended above floor on straight arms and toes; far limbs overlap; no one-leg balance with raised foot against leg
+Q07,P07_01,1,0,upright on one leg with other knee outward and foot against leg
+Q07,P07_02,1,0,upright on one leg with other knee outward and foot against leg
+Q07,P07_03,1,0,upright on one leg with other knee outward and foot against leg
+Q07,P07_04,1,0,upright on one leg with other knee outward and foot against leg
+Q07,P07_05,1,1,raised foot against standing leg and knee outward; standing foot cropped
+Q07,P08_01,0,0,upright with both feet down and body vertically aligned; no one-leg balance with raised foot against leg
+Q07,P08_02,0,0,upright with both feet down and body vertically aligned; no one-leg balance with raised foot against leg
+Q07,P08_03,0,0,upright body with legs together; feet covered by graphic; no one-leg balance with raised foot against leg
+Q07,P08_04,0,0,upright with both feet down and body vertically aligned; no one-leg balance with raised foot against leg
+Q07,P08_05,0,0,upright with both feet down and body vertically aligned; no one-leg balance with raised foot against leg
+Q07,P09_01,0,0,side bend with one arm raised and hand near leg; leg spread hidden by viewing angle; no one-leg balance with raised foot against leg
+Q07,P09_02,0,0,straight spread legs with side bend and hand toward shin; other arm raised; no one-leg balance with raised foot against leg
+Q07,P09_03,0,0,straight spread legs with side bend and hand toward shin; other arm raised; no one-leg balance with raised foot against leg
+Q07,P09_04,0,0,straight spread legs with side bend and hand reaching past shin; other arm raised; no one-leg balance with raised foot against leg
+Q07,P09_05,0,0,straight spread legs with side bend and hand toward shin; other arm raised; no one-leg balance with raised foot against leg
+Q07,P10_01,0,0,kneeling with hips back and torso folded toward floor; no one-leg balance with raised foot against leg
+Q07,P10_02,0,0,kneeling with hips back and torso folded toward floor; no one-leg balance with raised foot against leg
+Q07,P10_03,0,0,kneeling with hips back and torso folded toward floor; no one-leg balance with raised foot against leg
+Q07,P10_04,0,0,kneeling with hips back and torso folded toward floor; no one-leg balance with raised foot against leg
+Q07,P10_05,0,0,kneeling with hips back and torso folded toward floor; no one-leg balance with raised foot against leg
+Q08,P01_01,0,0,front knee bent and rear leg extended with arms overhead; no vertically aligned two-foot stance
+Q08,P01_02,0,0,arms overhead and front knee bent; rear lower leg cropped; no vertically aligned two-foot stance
+Q08,P01_03,0,0,arms overhead and feet staggered; knee angles obscured by frontal view and clothing; no vertically aligned two-foot stance
+Q08,P01_04,0,0,front knee bent and rear leg straight with arms overhead; no vertically aligned two-foot stance
+Q08,P01_05,0,0,arms overhead and staggered feet; knee angles unclear through dark clothing; no vertically aligned two-foot stance
+Q08,P02_01,0,0,wide stance with one knee bent and arms spread horizontally; no vertically aligned two-foot stance
+Q08,P02_02,0,0,arms spread and front knee bent; lower legs cropped; no vertically aligned two-foot stance
+Q08,P02_03,0,0,wide stance with front knee bent and rear leg straight; arms spread; no vertically aligned two-foot stance
+Q08,P02_04,0,0,staggered stance and one arm toward camera; far arm and knee alignment obscured; no vertically aligned two-foot stance
+Q08,P02_05,0,0,wide stance with one knee bent and arms spread horizontally; no vertically aligned two-foot stance
+Q08,P03_01,0,0,chest raised from prone position with hands down and elbows bent; no vertically aligned two-foot stance
+Q08,P03_02,0,0,chest raised with legs extended and hands down; elbows slightly bent; no vertically aligned two-foot stance
+Q08,P03_03,0,0,chest raised on straight arms with legs extended behind; no vertically aligned two-foot stance
+Q08,P03_04,0,0,chest raised on straight arms with legs extended behind; no vertically aligned two-foot stance
+Q08,P03_05,0,0,chest raised with legs behind and arms extended to floor; no vertically aligned two-foot stance
+Q08,P04_01,0,0,chest raised on straight arms with legs extended behind; no vertically aligned two-foot stance
+Q08,P04_02,0,0,chest raised on straight arms with legs extended behind; no vertically aligned two-foot stance
+Q08,P04_03,0,0,chest raised on straight arms with legs behind; knees somewhat flexed; no vertically aligned two-foot stance
+Q08,P04_04,0,0,chest raised on straight arms with legs extended behind; no vertically aligned two-foot stance
+Q08,P04_05,0,0,chest raised on straight arms with legs extended behind; no vertically aligned two-foot stance
+Q08,P05_01,0,0,hands and feet on floor with hips high in an inverted V; no vertically aligned two-foot stance
+Q08,P05_02,0,0,hands and feet on floor with hips high in an inverted V; no vertically aligned two-foot stance
+Q08,P05_03,0,0,hands and feet on floor with hips high in an inverted V; no vertically aligned two-foot stance
+Q08,P05_04,0,0,hands and feet on floor with hips high in an inverted V; no vertically aligned two-foot stance
+Q08,P05_05,0,0,hands and feet on floor with hips high in an inverted V; no vertically aligned two-foot stance
+Q08,P06_01,0,0,body extended above floor on straight arms and toes; no vertically aligned two-foot stance
+Q08,P06_02,0,0,body extended above floor on straight arms and toes; no vertically aligned two-foot stance
+Q08,P06_03,0,0,body extended above floor on straight arms and toes; no vertically aligned two-foot stance
+Q08,P06_04,0,0,body extended above floor on straight arms and toes; no vertically aligned two-foot stance
+Q08,P06_05,0,0,body extended above floor on straight arms and toes; far limbs overlap; no vertically aligned two-foot stance
+Q08,P07_01,0,0,upright on one leg with other knee outward and foot against leg; no vertically aligned two-foot stance
+Q08,P07_02,0,0,upright on one leg with other knee outward and foot against leg; no vertically aligned two-foot stance
+Q08,P07_03,0,0,upright on one leg with other knee outward and foot against leg; no vertically aligned two-foot stance
+Q08,P07_04,0,0,upright on one leg with other knee outward and foot against leg; no vertically aligned two-foot stance
+Q08,P07_05,0,0,raised foot against standing leg and knee outward; standing foot cropped; no vertically aligned two-foot stance
+Q08,P08_01,1,0,upright with both feet down and body vertically aligned
+Q08,P08_02,1,0,upright with both feet down and body vertically aligned
+Q08,P08_03,0,1,upright body with legs together; feet covered by graphic
+Q08,P08_04,1,0,upright with both feet down and body vertically aligned
+Q08,P08_05,1,0,upright with both feet down and body vertically aligned
+Q08,P09_01,0,0,side bend with one arm raised and hand near leg; leg spread hidden by viewing angle; no vertically aligned two-foot stance
+Q08,P09_02,0,0,straight spread legs with side bend and hand toward shin; other arm raised; no vertically aligned two-foot stance
+Q08,P09_03,0,0,straight spread legs with side bend and hand toward shin; other arm raised; no vertically aligned two-foot stance
+Q08,P09_04,0,0,straight spread legs with side bend and hand reaching past shin; other arm raised; no vertically aligned two-foot stance
+Q08,P09_05,0,0,straight spread legs with side bend and hand toward shin; other arm raised; no vertically aligned two-foot stance
+Q08,P10_01,0,0,kneeling with hips back and torso folded toward floor; no vertically aligned two-foot stance
+Q08,P10_02,0,0,kneeling with hips back and torso folded toward floor; no vertically aligned two-foot stance
+Q08,P10_03,0,0,kneeling with hips back and torso folded toward floor; no vertically aligned two-foot stance
+Q08,P10_04,0,0,kneeling with hips back and torso folded toward floor; no vertically aligned two-foot stance
+Q08,P10_05,0,0,kneeling with hips back and torso folded toward floor; no vertically aligned two-foot stance
+Q09,P01_01,0,0,front knee bent and rear leg extended with arms overhead; no clearly visible spread-leg sideways bend with raised arm
+Q09,P01_02,0,0,arms overhead and front knee bent; rear lower leg cropped; no clearly visible spread-leg sideways bend with raised arm
+Q09,P01_03,0,0,arms overhead and feet staggered; knee angles obscured by frontal view and clothing; no clearly visible spread-leg sideways bend with raised arm
+Q09,P01_04,0,0,front knee bent and rear leg straight with arms overhead; no clearly visible spread-leg sideways bend with raised arm
+Q09,P01_05,0,0,arms overhead and staggered feet; knee angles unclear through dark clothing; no clearly visible spread-leg sideways bend with raised arm
+Q09,P02_01,0,0,wide stance with one knee bent and arms spread horizontally; no clearly visible spread-leg sideways bend with raised arm
+Q09,P02_02,0,0,arms spread and front knee bent; lower legs cropped; no clearly visible spread-leg sideways bend with raised arm
+Q09,P02_03,0,0,wide stance with front knee bent and rear leg straight; arms spread; no clearly visible spread-leg sideways bend with raised arm
+Q09,P02_04,0,0,staggered stance and one arm toward camera; far arm and knee alignment obscured; no clearly visible spread-leg sideways bend with raised arm
+Q09,P02_05,0,0,wide stance with one knee bent and arms spread horizontally; no clearly visible spread-leg sideways bend with raised arm
+Q09,P03_01,0,0,chest raised from prone position with hands down and elbows bent; no clearly visible spread-leg sideways bend with raised arm
+Q09,P03_02,0,0,chest raised with legs extended and hands down; elbows slightly bent; no clearly visible spread-leg sideways bend with raised arm
+Q09,P03_03,0,0,chest raised on straight arms with legs extended behind; no clearly visible spread-leg sideways bend with raised arm
+Q09,P03_04,0,0,chest raised on straight arms with legs extended behind; no clearly visible spread-leg sideways bend with raised arm
+Q09,P03_05,0,0,chest raised with legs behind and arms extended to floor; no clearly visible spread-leg sideways bend with raised arm
+Q09,P04_01,0,0,chest raised on straight arms with legs extended behind; no clearly visible spread-leg sideways bend with raised arm
+Q09,P04_02,0,0,chest raised on straight arms with legs extended behind; no clearly visible spread-leg sideways bend with raised arm
+Q09,P04_03,0,0,chest raised on straight arms with legs behind; knees somewhat flexed; no clearly visible spread-leg sideways bend with raised arm
+Q09,P04_04,0,0,chest raised on straight arms with legs extended behind; no clearly visible spread-leg sideways bend with raised arm
+Q09,P04_05,0,0,chest raised on straight arms with legs extended behind; no clearly visible spread-leg sideways bend with raised arm
+Q09,P05_01,0,0,hands and feet on floor with hips high in an inverted V; no clearly visible spread-leg sideways bend with raised arm
+Q09,P05_02,0,0,hands and feet on floor with hips high in an inverted V; no clearly visible spread-leg sideways bend with raised arm
+Q09,P05_03,0,0,hands and feet on floor with hips high in an inverted V; no clearly visible spread-leg sideways bend with raised arm
+Q09,P05_04,0,0,hands and feet on floor with hips high in an inverted V; no clearly visible spread-leg sideways bend with raised arm
+Q09,P05_05,0,0,hands and feet on floor with hips high in an inverted V; no clearly visible spread-leg sideways bend with raised arm
+Q09,P06_01,0,0,body extended above floor on straight arms and toes; no clearly visible spread-leg sideways bend with raised arm
+Q09,P06_02,0,0,body extended above floor on straight arms and toes; no clearly visible spread-leg sideways bend with raised arm
+Q09,P06_03,0,0,body extended above floor on straight arms and toes; no clearly visible spread-leg sideways bend with raised arm
+Q09,P06_04,0,0,body extended above floor on straight arms and toes; no clearly visible spread-leg sideways bend with raised arm
+Q09,P06_05,0,0,body extended above floor on straight arms and toes; far limbs overlap; no clearly visible spread-leg sideways bend with raised arm
+Q09,P07_01,0,0,upright on one leg with other knee outward and foot against leg; no clearly visible spread-leg sideways bend with raised arm
+Q09,P07_02,0,0,upright on one leg with other knee outward and foot against leg; no clearly visible spread-leg sideways bend with raised arm
+Q09,P07_03,0,0,upright on one leg with other knee outward and foot against leg; no clearly visible spread-leg sideways bend with raised arm
+Q09,P07_04,0,0,upright on one leg with other knee outward and foot against leg; no clearly visible spread-leg sideways bend with raised arm
+Q09,P07_05,0,0,raised foot against standing leg and knee outward; standing foot cropped; no clearly visible spread-leg sideways bend with raised arm
+Q09,P08_01,0,0,upright with both feet down and body vertically aligned; no clearly visible spread-leg sideways bend with raised arm
+Q09,P08_02,0,0,upright with both feet down and body vertically aligned; no clearly visible spread-leg sideways bend with raised arm
+Q09,P08_03,0,0,upright body with legs together; feet covered by graphic; no clearly visible spread-leg sideways bend with raised arm
+Q09,P08_04,0,0,upright with both feet down and body vertically aligned; no clearly visible spread-leg sideways bend with raised arm
+Q09,P08_05,0,0,upright with both feet down and body vertically aligned; no clearly visible spread-leg sideways bend with raised arm
+Q09,P09_01,0,1,side bend with one arm raised and hand near leg; leg spread hidden by viewing angle
+Q09,P09_02,1,0,straight spread legs with side bend and hand toward shin; other arm raised
+Q09,P09_03,1,0,straight spread legs with side bend and hand toward shin; other arm raised
+Q09,P09_04,1,0,straight spread legs with side bend and hand reaching past shin; other arm raised
+Q09,P09_05,1,0,straight spread legs with side bend and hand toward shin; other arm raised
+Q09,P10_01,0,0,kneeling with hips back and torso folded toward floor; no clearly visible spread-leg sideways bend with raised arm
+Q09,P10_02,0,0,kneeling with hips back and torso folded toward floor; no clearly visible spread-leg sideways bend with raised arm
+Q09,P10_03,0,0,kneeling with hips back and torso folded toward floor; no clearly visible spread-leg sideways bend with raised arm
+Q09,P10_04,0,0,kneeling with hips back and torso folded toward floor; no clearly visible spread-leg sideways bend with raised arm
+Q09,P10_05,0,0,kneeling with hips back and torso folded toward floor; no clearly visible spread-leg sideways bend with raised arm
+Q10,P01_01,0,0,front knee bent and rear leg extended with arms overhead; no kneeling hips-back forward fold
+Q10,P01_02,0,0,arms overhead and front knee bent; rear lower leg cropped; no kneeling hips-back forward fold
+Q10,P01_03,0,0,arms overhead and feet staggered; knee angles obscured by frontal view and clothing; no kneeling hips-back forward fold
+Q10,P01_04,0,0,front knee bent and rear leg straight with arms overhead; no kneeling hips-back forward fold
+Q10,P01_05,0,0,arms overhead and staggered feet; knee angles unclear through dark clothing; no kneeling hips-back forward fold
+Q10,P02_01,0,0,wide stance with one knee bent and arms spread horizontally; no kneeling hips-back forward fold
+Q10,P02_02,0,0,arms spread and front knee bent; lower legs cropped; no kneeling hips-back forward fold
+Q10,P02_03,0,0,wide stance with front knee bent and rear leg straight; arms spread; no kneeling hips-back forward fold
+Q10,P02_04,0,0,staggered stance and one arm toward camera; far arm and knee alignment obscured; no kneeling hips-back forward fold
+Q10,P02_05,0,0,wide stance with one knee bent and arms spread horizontally; no kneeling hips-back forward fold
+Q10,P03_01,0,0,chest raised from prone position with hands down and elbows bent; no kneeling hips-back forward fold
+Q10,P03_02,0,0,chest raised with legs extended and hands down; elbows slightly bent; no kneeling hips-back forward fold
+Q10,P03_03,0,0,chest raised on straight arms with legs extended behind; no kneeling hips-back forward fold
+Q10,P03_04,0,0,chest raised on straight arms with legs extended behind; no kneeling hips-back forward fold
+Q10,P03_05,0,0,chest raised with legs behind and arms extended to floor; no kneeling hips-back forward fold
+Q10,P04_01,0,0,chest raised on straight arms with legs extended behind; no kneeling hips-back forward fold
+Q10,P04_02,0,0,chest raised on straight arms with legs extended behind; no kneeling hips-back forward fold
+Q10,P04_03,0,0,chest raised on straight arms with legs behind; knees somewhat flexed; no kneeling hips-back forward fold
+Q10,P04_04,0,0,chest raised on straight arms with legs extended behind; no kneeling hips-back forward fold
+Q10,P04_05,0,0,chest raised on straight arms with legs extended behind; no kneeling hips-back forward fold
+Q10,P05_01,0,0,hands and feet on floor with hips high in an inverted V; no kneeling hips-back forward fold
+Q10,P05_02,0,0,hands and feet on floor with hips high in an inverted V; no kneeling hips-back forward fold
+Q10,P05_03,0,0,hands and feet on floor with hips high in an inverted V; no kneeling hips-back forward fold
+Q10,P05_04,0,0,hands and feet on floor with hips high in an inverted V; no kneeling hips-back forward fold
+Q10,P05_05,0,0,hands and feet on floor with hips high in an inverted V; no kneeling hips-back forward fold
+Q10,P06_01,0,0,body extended above floor on straight arms and toes; no kneeling hips-back forward fold
+Q10,P06_02,0,0,body extended above floor on straight arms and toes; no kneeling hips-back forward fold
+Q10,P06_03,0,0,body extended above floor on straight arms and toes; no kneeling hips-back forward fold
+Q10,P06_04,0,0,body extended above floor on straight arms and toes; no kneeling hips-back forward fold
+Q10,P06_05,0,0,body extended above floor on straight arms and toes; far limbs overlap; no kneeling hips-back forward fold
+Q10,P07_01,0,0,upright on one leg with other knee outward and foot against leg; no kneeling hips-back forward fold
+Q10,P07_02,0,0,upright on one leg with other knee outward and foot against leg; no kneeling hips-back forward fold
+Q10,P07_03,0,0,upright on one leg with other knee outward and foot against leg; no kneeling hips-back forward fold
+Q10,P07_04,0,0,upright on one leg with other knee outward and foot against leg; no kneeling hips-back forward fold
+Q10,P07_05,0,0,raised foot against standing leg and knee outward; standing foot cropped; no kneeling hips-back forward fold
+Q10,P08_01,0,0,upright with both feet down and body vertically aligned; no kneeling hips-back forward fold
+Q10,P08_02,0,0,upright with both feet down and body vertically aligned; no kneeling hips-back forward fold
+Q10,P08_03,0,0,upright body with legs together; feet covered by graphic; no kneeling hips-back forward fold
+Q10,P08_04,0,0,upright with both feet down and body vertically aligned; no kneeling hips-back forward fold
+Q10,P08_05,0,0,upright with both feet down and body vertically aligned; no kneeling hips-back forward fold
+Q10,P09_01,0,0,side bend with one arm raised and hand near leg; leg spread hidden by viewing angle; no kneeling hips-back forward fold
+Q10,P09_02,0,0,straight spread legs with side bend and hand toward shin; other arm raised; no kneeling hips-back forward fold
+Q10,P09_03,0,0,straight spread legs with side bend and hand toward shin; other arm raised; no kneeling hips-back forward fold
+Q10,P09_04,0,0,straight spread legs with side bend and hand reaching past shin; other arm raised; no kneeling hips-back forward fold
+Q10,P09_05,0,0,straight spread legs with side bend and hand toward shin; other arm raised; no kneeling hips-back forward fold
+Q10,P10_01,1,0,kneeling with hips back and torso folded toward floor
+Q10,P10_02,1,0,kneeling with hips back and torso folded toward floor
+Q10,P10_03,1,0,kneeling with hips back and torso folded toward floor
+Q10,P10_04,1,0,kneeling with hips back and torso folded toward floor
+Q10,P10_05,1,0,kneeling with hips back and torso folded toward floor

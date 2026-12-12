@@ -6,11 +6,16 @@ venv/
 .env
 .env.*
 !.env.example
+/.kaggle-private/
 /data/raw_images/
 /data/clips/
 /data/audio/
 /data/checks/
 /data/models/
 /data/embeddings/
+/data/indexes/*
+!/data/indexes/*.npz
+/slides/Kich-ban-ASUNA-text.pdf
 /data/.asuna-collection-pending
+/results/vis/
 .DS_Store

@@ -1,0 +1,374 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ASUNA-text benchmark</title>
+<style>body{font:15px system-ui;margin:24px;max-width:1500px}section{margin:40px 0}table{border-collapse:collapse;width:100%}td,th{padding:8px;border:1px solid #aaa}figure{display:inline-block;margin:4px;width:180px;vertical-align:top}img{width:176px;height:110px;object-fit:contain;border:2px solid #aaa}.relevant{border:3px solid green}figcaption{font-size:12px}h3{margin-bottom:4px}</style>
+<h1>ASUNA-text: five-method evidence gallery</h1><p>10 queries / 50 DB images. AI-reviewed text labels, not human gold. Green = relevant. Existing query set, not an unseen test.</p>
+<section><h2>Q01: A person holds a forward lunge with the front knee bent, the back leg extended, and both arms reaching overhead.</h2><p>Relevant: P01_01, P01_04</p>
+<h3>PE-Core bigG — first relevant rank 1</h3><div>
+<figure><img class="relevant" src="../data/raw_images/db/P01_04.jpg" alt="P01_04"><figcaption>#1 P01_04</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P01_02.jpg" alt="P01_02"><figcaption>#2 P01_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P09_02.jpg" alt="P09_02"><figcaption>#3 P09_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P01_03.jpg" alt="P01_03"><figcaption>#4 P01_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P02_01.jpg" alt="P02_01"><figcaption>#5 P02_01</figcaption></figure>
+</div>
+<h3>SigLIP 2 Giant — first relevant rank 37</h3><div>
+<figure><img class="" src="../data/raw_images/db/P08_01.jpg" alt="P08_01"><figcaption>#1 P08_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P07_01.jpg" alt="P07_01"><figcaption>#2 P07_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P01_05.jpg" alt="P01_05"><figcaption>#3 P01_05</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P03_05.jpg" alt="P03_05"><figcaption>#4 P03_05</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P07_05.jpg" alt="P07_05"><figcaption>#5 P07_05</figcaption></figure>
+</div>
+<h3>BM25 + BLIP — first relevant rank 2</h3><div>
+<figure><img class="" src="../data/raw_images/db/P09_03.jpg" alt="P09_03"><figcaption>#1 P09_03</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P01_01.jpg" alt="P01_01"><figcaption>#2 P01_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P10_03.jpg" alt="P10_03"><figcaption>#3 P10_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P08_01.jpg" alt="P08_01"><figcaption>#4 P08_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P08_02.jpg" alt="P08_02"><figcaption>#5 P08_02</figcaption></figure>
+</div>
+<h3>BGE-M3 + BLIP — first relevant rank 19</h3><div>
+<figure><img class="" src="../data/raw_images/db/P06_02.jpg" alt="P06_02"><figcaption>#1 P06_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P05_02.jpg" alt="P05_02"><figcaption>#2 P05_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P02_03.jpg" alt="P02_03"><figcaption>#3 P02_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P09_03.jpg" alt="P09_03"><figcaption>#4 P09_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P02_05.jpg" alt="P02_05"><figcaption>#5 P02_05</figcaption></figure>
+</div>
+<h3>BGE-M3 + BM25 RRF — first relevant rank 20</h3><div>
+<figure><img class="" src="../data/raw_images/db/P09_03.jpg" alt="P09_03"><figcaption>#1 P09_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P08_02.jpg" alt="P08_02"><figcaption>#2 P08_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P02_01.jpg" alt="P02_01"><figcaption>#3 P02_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P05_02.jpg" alt="P05_02"><figcaption>#4 P05_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P08_01.jpg" alt="P08_01"><figcaption>#5 P08_01</figcaption></figure>
+</div>
+</section>
+<section><h2>Q02: A person stands in a wide lunge with the front knee bent, the back leg straight, and both arms extended sideways at shoulder height.</h2><p>Relevant: P02_01, P02_03, P02_05</p>
+<h3>PE-Core bigG — first relevant rank 4</h3><div>
+<figure><img class="" src="../data/raw_images/db/P01_02.jpg" alt="P01_02"><figcaption>#1 P01_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P01_04.jpg" alt="P01_04"><figcaption>#2 P01_04</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P09_02.jpg" alt="P09_02"><figcaption>#3 P09_02</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P02_01.jpg" alt="P02_01"><figcaption>#4 P02_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P02_02.jpg" alt="P02_02"><figcaption>#5 P02_02</figcaption></figure>
+</div>
+<h3>SigLIP 2 Giant — first relevant rank 15</h3><div>
+<figure><img class="" src="../data/raw_images/db/P08_01.jpg" alt="P08_01"><figcaption>#1 P08_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P07_01.jpg" alt="P07_01"><figcaption>#2 P07_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P10_05.jpg" alt="P10_05"><figcaption>#3 P10_05</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P02_04.jpg" alt="P02_04"><figcaption>#4 P02_04</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P01_05.jpg" alt="P01_05"><figcaption>#5 P01_05</figcaption></figure>
+</div>
+<h3>BM25 + BLIP — first relevant rank 5</h3><div>
+<figure><img class="" src="../data/raw_images/db/P08_01.jpg" alt="P08_01"><figcaption>#1 P08_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P09_03.jpg" alt="P09_03"><figcaption>#2 P09_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P01_01.jpg" alt="P01_01"><figcaption>#3 P01_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P10_03.jpg" alt="P10_03"><figcaption>#4 P10_03</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P02_01.jpg" alt="P02_01"><figcaption>#5 P02_01</figcaption></figure>
+</div>
+<h3>BGE-M3 + BLIP — first relevant rank 2</h3><div>
+<figure><img class="" src="../data/raw_images/db/P06_02.jpg" alt="P06_02"><figcaption>#1 P06_02</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P02_03.jpg" alt="P02_03"><figcaption>#2 P02_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P05_02.jpg" alt="P05_02"><figcaption>#3 P05_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P09_03.jpg" alt="P09_03"><figcaption>#4 P09_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P10_05.jpg" alt="P10_05"><figcaption>#5 P10_05</figcaption></figure>
+</div>
+<h3>BGE-M3 + BM25 RRF — first relevant rank 3</h3><div>
+<figure><img class="" src="../data/raw_images/db/P09_03.jpg" alt="P09_03"><figcaption>#1 P09_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P08_01.jpg" alt="P08_01"><figcaption>#2 P08_01</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P02_01.jpg" alt="P02_01"><figcaption>#3 P02_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P10_03.jpg" alt="P10_03"><figcaption>#4 P10_03</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P02_03.jpg" alt="P02_03"><figcaption>#5 P02_03</figcaption></figure>
+</div>
+</section>
+<section><h2>Q03: A person lies face down with the legs extended back and lifts the chest into a backbend with the hands on the floor.</h2><p>Relevant: P03_01, P03_02, P03_03, P03_04, P03_05, P04_01, P04_02, P04_03, P04_04, P04_05</p>
+<h3>PE-Core bigG — first relevant rank 6</h3><div>
+<figure><img class="" src="../data/raw_images/db/P10_04.jpg" alt="P10_04"><figcaption>#1 P10_04</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P10_03.jpg" alt="P10_03"><figcaption>#2 P10_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P05_02.jpg" alt="P05_02"><figcaption>#3 P05_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P10_01.jpg" alt="P10_01"><figcaption>#4 P10_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P05_03.jpg" alt="P05_03"><figcaption>#5 P05_03</figcaption></figure>
+</div>
+<h3>SigLIP 2 Giant — first relevant rank 8</h3><div>
+<figure><img class="" src="../data/raw_images/db/P07_01.jpg" alt="P07_01"><figcaption>#1 P07_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P08_01.jpg" alt="P08_01"><figcaption>#2 P08_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P07_05.jpg" alt="P07_05"><figcaption>#3 P07_05</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P08_02.jpg" alt="P08_02"><figcaption>#4 P08_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P10_02.jpg" alt="P10_02"><figcaption>#5 P10_02</figcaption></figure>
+</div>
+<h3>BM25 + BLIP — first relevant rank 7</h3><div>
+<figure><img class="" src="../data/raw_images/db/P05_02.jpg" alt="P05_02"><figcaption>#1 P05_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P10_03.jpg" alt="P10_03"><figcaption>#2 P10_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P09_03.jpg" alt="P09_03"><figcaption>#3 P09_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P01_01.jpg" alt="P01_01"><figcaption>#4 P01_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P10_05.jpg" alt="P10_05"><figcaption>#5 P10_05</figcaption></figure>
+</div>
+<h3>BGE-M3 + BLIP — first relevant rank 7</h3><div>
+<figure><img class="" src="../data/raw_images/db/P10_05.jpg" alt="P10_05"><figcaption>#1 P10_05</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P05_02.jpg" alt="P05_02"><figcaption>#2 P05_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P10_03.jpg" alt="P10_03"><figcaption>#3 P10_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P06_02.jpg" alt="P06_02"><figcaption>#4 P06_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P06_03.jpg" alt="P06_03"><figcaption>#5 P06_03</figcaption></figure>
+</div>
+<h3>BGE-M3 + BM25 RRF — first relevant rank 9</h3><div>
+<figure><img class="" src="../data/raw_images/db/P05_02.jpg" alt="P05_02"><figcaption>#1 P05_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P10_03.jpg" alt="P10_03"><figcaption>#2 P10_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P10_05.jpg" alt="P10_05"><figcaption>#3 P10_05</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P09_03.jpg" alt="P09_03"><figcaption>#4 P09_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P06_03.jpg" alt="P06_03"><figcaption>#5 P06_03</figcaption></figure>
+</div>
+</section>
+<section><h2>Q04: A person presses into straight arms to lift the chest into a backbend, with the legs extended behind.</h2><p>Relevant: P03_03, P03_04, P03_05, P04_01, P04_02, P04_03, P04_04, P04_05</p>
+<h3>PE-Core bigG — first relevant rank 1</h3><div>
+<figure><img class="relevant" src="../data/raw_images/db/P04_04.jpg" alt="P04_04"><figcaption>#1 P04_04</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P08_01.jpg" alt="P08_01"><figcaption>#2 P08_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P10_04.jpg" alt="P10_04"><figcaption>#3 P10_04</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P03_01.jpg" alt="P03_01"><figcaption>#4 P03_01</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P04_05.jpg" alt="P04_05"><figcaption>#5 P04_05</figcaption></figure>
+</div>
+<h3>SigLIP 2 Giant — first relevant rank 4</h3><div>
+<figure><img class="" src="../data/raw_images/db/P07_01.jpg" alt="P07_01"><figcaption>#1 P07_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P01_05.jpg" alt="P01_05"><figcaption>#2 P01_05</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P08_01.jpg" alt="P08_01"><figcaption>#3 P08_01</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P03_05.jpg" alt="P03_05"><figcaption>#4 P03_05</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P05_04.jpg" alt="P05_04"><figcaption>#5 P05_04</figcaption></figure>
+</div>
+<h3>BM25 + BLIP — first relevant rank 7</h3><div>
+<figure><img class="" src="../data/raw_images/db/P09_03.jpg" alt="P09_03"><figcaption>#1 P09_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P08_02.jpg" alt="P08_02"><figcaption>#2 P08_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P05_05.jpg" alt="P05_05"><figcaption>#3 P05_05</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P07_02.jpg" alt="P07_02"><figcaption>#4 P07_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P09_01.jpg" alt="P09_01"><figcaption>#5 P09_01</figcaption></figure>
+</div>
+<h3>BGE-M3 + BLIP — first relevant rank 5</h3><div>
+<figure><img class="" src="../data/raw_images/db/P05_02.jpg" alt="P05_02"><figcaption>#1 P05_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P06_02.jpg" alt="P06_02"><figcaption>#2 P06_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P02_03.jpg" alt="P02_03"><figcaption>#3 P02_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P06_03.jpg" alt="P06_03"><figcaption>#4 P06_03</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P03_04.jpg" alt="P03_04"><figcaption>#5 P03_04</figcaption></figure>
+</div>
+<h3>BGE-M3 + BM25 RRF — first relevant rank 6</h3><div>
+<figure><img class="" src="../data/raw_images/db/P09_03.jpg" alt="P09_03"><figcaption>#1 P09_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P08_02.jpg" alt="P08_02"><figcaption>#2 P08_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P05_02.jpg" alt="P05_02"><figcaption>#3 P05_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P10_05.jpg" alt="P10_05"><figcaption>#4 P10_05</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P06_03.jpg" alt="P06_03"><figcaption>#5 P06_03</figcaption></figure>
+</div>
+</section>
+<section><h2>Q05: A person supports their weight on their hands and feet with hips lifted high, forming an inverted V with the body.</h2><p>Relevant: P05_01, P05_02, P05_03, P05_04, P05_05</p>
+<h3>PE-Core bigG — first relevant rank 1</h3><div>
+<figure><img class="relevant" src="../data/raw_images/db/P05_03.jpg" alt="P05_03"><figcaption>#1 P05_03</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P05_02.jpg" alt="P05_02"><figcaption>#2 P05_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P08_01.jpg" alt="P08_01"><figcaption>#3 P08_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P08_02.jpg" alt="P08_02"><figcaption>#4 P08_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P08_03.jpg" alt="P08_03"><figcaption>#5 P08_03</figcaption></figure>
+</div>
+<h3>SigLIP 2 Giant — first relevant rank 8</h3><div>
+<figure><img class="" src="../data/raw_images/db/P07_01.jpg" alt="P07_01"><figcaption>#1 P07_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P08_01.jpg" alt="P08_01"><figcaption>#2 P08_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P01_05.jpg" alt="P01_05"><figcaption>#3 P01_05</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P07_05.jpg" alt="P07_05"><figcaption>#4 P07_05</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P08_05.jpg" alt="P08_05"><figcaption>#5 P08_05</figcaption></figure>
+</div>
+<h3>BM25 + BLIP — first relevant rank 2</h3><div>
+<figure><img class="" src="../data/raw_images/db/P09_03.jpg" alt="P09_03"><figcaption>#1 P09_03</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P05_01.jpg" alt="P05_01"><figcaption>#2 P05_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P01_01.jpg" alt="P01_01"><figcaption>#3 P01_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P10_05.jpg" alt="P10_05"><figcaption>#4 P10_05</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P05_05.jpg" alt="P05_05"><figcaption>#5 P05_05</figcaption></figure>
+</div>
+<h3>BGE-M3 + BLIP — first relevant rank 2</h3><div>
+<figure><img class="" src="../data/raw_images/db/P02_03.jpg" alt="P02_03"><figcaption>#1 P02_03</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P05_02.jpg" alt="P05_02"><figcaption>#2 P05_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P09_03.jpg" alt="P09_03"><figcaption>#3 P09_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P06_02.jpg" alt="P06_02"><figcaption>#4 P06_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P04_04.jpg" alt="P04_04"><figcaption>#5 P04_04</figcaption></figure>
+</div>
+<h3>BGE-M3 + BM25 RRF — first relevant rank 2</h3><div>
+<figure><img class="" src="../data/raw_images/db/P09_03.jpg" alt="P09_03"><figcaption>#1 P09_03</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P05_02.jpg" alt="P05_02"><figcaption>#2 P05_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P08_02.jpg" alt="P08_02"><figcaption>#3 P08_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P06_05.jpg" alt="P06_05"><figcaption>#4 P06_05</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P06_03.jpg" alt="P06_03"><figcaption>#5 P06_03</figcaption></figure>
+</div>
+</section>
+<section><h2>Q06: A person holds the body in a straight line above the floor, supported by straight arms and toes with both legs extended back.</h2><p>Relevant: P06_01, P06_02, P06_03, P06_04, P06_05</p>
+<h3>PE-Core bigG — first relevant rank 2</h3><div>
+<figure><img class="" src="../data/raw_images/db/P05_02.jpg" alt="P05_02"><figcaption>#1 P05_02</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P06_02.jpg" alt="P06_02"><figcaption>#2 P06_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P04_05.jpg" alt="P04_05"><figcaption>#3 P04_05</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P06_04.jpg" alt="P06_04"><figcaption>#4 P06_04</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P03_04.jpg" alt="P03_04"><figcaption>#5 P03_04</figcaption></figure>
+</div>
+<h3>SigLIP 2 Giant — first relevant rank 19</h3><div>
+<figure><img class="" src="../data/raw_images/db/P07_01.jpg" alt="P07_01"><figcaption>#1 P07_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P08_01.jpg" alt="P08_01"><figcaption>#2 P08_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P07_05.jpg" alt="P07_05"><figcaption>#3 P07_05</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P02_05.jpg" alt="P02_05"><figcaption>#4 P02_05</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P01_05.jpg" alt="P01_05"><figcaption>#5 P01_05</figcaption></figure>
+</div>
+<h3>BM25 + BLIP — first relevant rank 8</h3><div>
+<figure><img class="" src="../data/raw_images/db/P09_03.jpg" alt="P09_03"><figcaption>#1 P09_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P05_02.jpg" alt="P05_02"><figcaption>#2 P05_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P10_03.jpg" alt="P10_03"><figcaption>#3 P10_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P01_01.jpg" alt="P01_01"><figcaption>#4 P01_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P02_01.jpg" alt="P02_01"><figcaption>#5 P02_01</figcaption></figure>
+</div>
+<h3>BGE-M3 + BLIP — first relevant rank 4</h3><div>
+<figure><img class="" src="../data/raw_images/db/P05_02.jpg" alt="P05_02"><figcaption>#1 P05_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P09_03.jpg" alt="P09_03"><figcaption>#2 P09_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P02_03.jpg" alt="P02_03"><figcaption>#3 P02_03</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P06_03.jpg" alt="P06_03"><figcaption>#4 P06_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P07_01.jpg" alt="P07_01"><figcaption>#5 P07_01</figcaption></figure>
+</div>
+<h3>BGE-M3 + BM25 RRF — first relevant rank 4</h3><div>
+<figure><img class="" src="../data/raw_images/db/P05_02.jpg" alt="P05_02"><figcaption>#1 P05_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P09_03.jpg" alt="P09_03"><figcaption>#2 P09_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P10_03.jpg" alt="P10_03"><figcaption>#3 P10_03</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P06_03.jpg" alt="P06_03"><figcaption>#4 P06_03</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P06_05.jpg" alt="P06_05"><figcaption>#5 P06_05</figcaption></figure>
+</div>
+</section>
+<section><h2>Q07: A person balances upright on one leg with the other knee turned outward and the raised foot against the standing leg.</h2><p>Relevant: P07_01, P07_02, P07_03, P07_04, P07_05</p>
+<h3>PE-Core bigG — first relevant rank 1</h3><div>
+<figure><img class="relevant" src="../data/raw_images/db/P07_03.jpg" alt="P07_03"><figcaption>#1 P07_03</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P07_05.jpg" alt="P07_05"><figcaption>#2 P07_05</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P07_02.jpg" alt="P07_02"><figcaption>#3 P07_02</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P07_01.jpg" alt="P07_01"><figcaption>#4 P07_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P08_05.jpg" alt="P08_05"><figcaption>#5 P08_05</figcaption></figure>
+</div>
+<h3>SigLIP 2 Giant — first relevant rank 2</h3><div>
+<figure><img class="" src="../data/raw_images/db/P08_01.jpg" alt="P08_01"><figcaption>#1 P08_01</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P07_01.jpg" alt="P07_01"><figcaption>#2 P07_01</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P07_05.jpg" alt="P07_05"><figcaption>#3 P07_05</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P05_04.jpg" alt="P05_04"><figcaption>#4 P05_04</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P01_05.jpg" alt="P01_05"><figcaption>#5 P01_05</figcaption></figure>
+</div>
+<h3>BM25 + BLIP — first relevant rank 2</h3><div>
+<figure><img class="" src="../data/raw_images/db/P09_03.jpg" alt="P09_03"><figcaption>#1 P09_03</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P07_01.jpg" alt="P07_01"><figcaption>#2 P07_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P01_01.jpg" alt="P01_01"><figcaption>#3 P01_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P08_05.jpg" alt="P08_05"><figcaption>#4 P08_05</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P10_05.jpg" alt="P10_05"><figcaption>#5 P10_05</figcaption></figure>
+</div>
+<h3>BGE-M3 + BLIP — first relevant rank 4</h3><div>
+<figure><img class="" src="../data/raw_images/db/P06_02.jpg" alt="P06_02"><figcaption>#1 P06_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P02_03.jpg" alt="P02_03"><figcaption>#2 P02_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P05_02.jpg" alt="P05_02"><figcaption>#3 P05_02</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P07_01.jpg" alt="P07_01"><figcaption>#4 P07_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P04_04.jpg" alt="P04_04"><figcaption>#5 P04_04</figcaption></figure>
+</div>
+<h3>BGE-M3 + BM25 RRF — first relevant rank 1</h3><div>
+<figure><img class="relevant" src="../data/raw_images/db/P07_01.jpg" alt="P07_01"><figcaption>#1 P07_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P09_03.jpg" alt="P09_03"><figcaption>#2 P09_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P08_05.jpg" alt="P08_05"><figcaption>#3 P08_05</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P05_02.jpg" alt="P05_02"><figcaption>#4 P05_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P10_05.jpg" alt="P10_05"><figcaption>#5 P10_05</figcaption></figure>
+</div>
+</section>
+<section><h2>Q08: A person stands upright with both feet on the floor and the body aligned vertically.</h2><p>Relevant: P08_01, P08_02, P08_04, P08_05</p>
+<h3>PE-Core bigG — first relevant rank 1</h3><div>
+<figure><img class="relevant" src="../data/raw_images/db/P08_05.jpg" alt="P08_05"><figcaption>#1 P08_05</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P08_02.jpg" alt="P08_02"><figcaption>#2 P08_02</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P08_01.jpg" alt="P08_01"><figcaption>#3 P08_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P07_02.jpg" alt="P07_02"><figcaption>#4 P07_02</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P08_04.jpg" alt="P08_04"><figcaption>#5 P08_04</figcaption></figure>
+</div>
+<h3>SigLIP 2 Giant — first relevant rank 3</h3><div>
+<figure><img class="" src="../data/raw_images/db/P07_01.jpg" alt="P07_01"><figcaption>#1 P07_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P05_04.jpg" alt="P05_04"><figcaption>#2 P05_04</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P08_01.jpg" alt="P08_01"><figcaption>#3 P08_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P06_02.jpg" alt="P06_02"><figcaption>#4 P06_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P10_02.jpg" alt="P10_02"><figcaption>#5 P10_02</figcaption></figure>
+</div>
+<h3>BM25 + BLIP — first relevant rank 4</h3><div>
+<figure><img class="" src="../data/raw_images/db/P09_03.jpg" alt="P09_03"><figcaption>#1 P09_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P05_02.jpg" alt="P05_02"><figcaption>#2 P05_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P10_03.jpg" alt="P10_03"><figcaption>#3 P10_03</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P08_01.jpg" alt="P08_01"><figcaption>#4 P08_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P01_01.jpg" alt="P01_01"><figcaption>#5 P01_01</figcaption></figure>
+</div>
+<h3>BGE-M3 + BLIP — first relevant rank 3</h3><div>
+<figure><img class="" src="../data/raw_images/db/P05_02.jpg" alt="P05_02"><figcaption>#1 P05_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P07_01.jpg" alt="P07_01"><figcaption>#2 P07_01</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P08_05.jpg" alt="P08_05"><figcaption>#3 P08_05</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P02_03.jpg" alt="P02_03"><figcaption>#4 P02_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P09_03.jpg" alt="P09_03"><figcaption>#5 P09_03</figcaption></figure>
+</div>
+<h3>BGE-M3 + BM25 RRF — first relevant rank 5</h3><div>
+<figure><img class="" src="../data/raw_images/db/P05_02.jpg" alt="P05_02"><figcaption>#1 P05_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P09_03.jpg" alt="P09_03"><figcaption>#2 P09_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P10_03.jpg" alt="P10_03"><figcaption>#3 P10_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P10_05.jpg" alt="P10_05"><figcaption>#4 P10_05</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P08_01.jpg" alt="P08_01"><figcaption>#5 P08_01</figcaption></figure>
+</div>
+</section>
+<section><h2>Q09: A person stands with legs spread and straight, bending sideways over one leg with one hand reaching toward the shin and the other arm raised.</h2><p>Relevant: P09_02, P09_03, P09_04, P09_05</p>
+<h3>PE-Core bigG — first relevant rank 6</h3><div>
+<figure><img class="" src="../data/raw_images/db/P07_03.jpg" alt="P07_03"><figcaption>#1 P07_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P08_04.jpg" alt="P08_04"><figcaption>#2 P08_04</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P08_05.jpg" alt="P08_05"><figcaption>#3 P08_05</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P08_02.jpg" alt="P08_02"><figcaption>#4 P08_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P09_01.jpg" alt="P09_01"><figcaption>#5 P09_01</figcaption></figure>
+</div>
+<h3>SigLIP 2 Giant — first relevant rank 22</h3><div>
+<figure><img class="" src="../data/raw_images/db/P07_01.jpg" alt="P07_01"><figcaption>#1 P07_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P08_01.jpg" alt="P08_01"><figcaption>#2 P08_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P01_05.jpg" alt="P01_05"><figcaption>#3 P01_05</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P10_05.jpg" alt="P10_05"><figcaption>#4 P10_05</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P05_04.jpg" alt="P05_04"><figcaption>#5 P05_04</figcaption></figure>
+</div>
+<h3>BM25 + BLIP — first relevant rank 1</h3><div>
+<figure><img class="relevant" src="../data/raw_images/db/P09_03.jpg" alt="P09_03"><figcaption>#1 P09_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P08_01.jpg" alt="P08_01"><figcaption>#2 P08_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P01_01.jpg" alt="P01_01"><figcaption>#3 P01_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P08_02.jpg" alt="P08_02"><figcaption>#4 P08_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P02_01.jpg" alt="P02_01"><figcaption>#5 P02_01</figcaption></figure>
+</div>
+<h3>BGE-M3 + BLIP — first relevant rank 7</h3><div>
+<figure><img class="" src="../data/raw_images/db/P10_05.jpg" alt="P10_05"><figcaption>#1 P10_05</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P07_01.jpg" alt="P07_01"><figcaption>#2 P07_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P02_03.jpg" alt="P02_03"><figcaption>#3 P02_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P06_02.jpg" alt="P06_02"><figcaption>#4 P06_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P05_02.jpg" alt="P05_02"><figcaption>#5 P05_02</figcaption></figure>
+</div>
+<h3>BGE-M3 + BM25 RRF — first relevant rank 1</h3><div>
+<figure><img class="relevant" src="../data/raw_images/db/P09_03.jpg" alt="P09_03"><figcaption>#1 P09_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P10_05.jpg" alt="P10_05"><figcaption>#2 P10_05</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P08_01.jpg" alt="P08_01"><figcaption>#3 P08_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P02_01.jpg" alt="P02_01"><figcaption>#4 P02_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P08_02.jpg" alt="P08_02"><figcaption>#5 P08_02</figcaption></figure>
+</div>
+</section>
+<section><h2>Q10: A person kneels with the hips back toward the heels and the torso folded down toward the floor.</h2><p>Relevant: P10_01, P10_02, P10_03, P10_04, P10_05</p>
+<h3>PE-Core bigG — first relevant rank 1</h3><div>
+<figure><img class="relevant" src="../data/raw_images/db/P10_03.jpg" alt="P10_03"><figcaption>#1 P10_03</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P10_01.jpg" alt="P10_01"><figcaption>#2 P10_01</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P10_04.jpg" alt="P10_04"><figcaption>#3 P10_04</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P10_02.jpg" alt="P10_02"><figcaption>#4 P10_02</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P10_05.jpg" alt="P10_05"><figcaption>#5 P10_05</figcaption></figure>
+</div>
+<h3>SigLIP 2 Giant — first relevant rank 6</h3><div>
+<figure><img class="" src="../data/raw_images/db/P07_01.jpg" alt="P07_01"><figcaption>#1 P07_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P05_04.jpg" alt="P05_04"><figcaption>#2 P05_04</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P04_03.jpg" alt="P04_03"><figcaption>#3 P04_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P02_05.jpg" alt="P02_05"><figcaption>#4 P02_05</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P03_05.jpg" alt="P03_05"><figcaption>#5 P03_05</figcaption></figure>
+</div>
+<h3>BM25 + BLIP — first relevant rank 3</h3><div>
+<figure><img class="" src="../data/raw_images/db/P05_02.jpg" alt="P05_02"><figcaption>#1 P05_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P09_03.jpg" alt="P09_03"><figcaption>#2 P09_03</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P10_03.jpg" alt="P10_03"><figcaption>#3 P10_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P01_01.jpg" alt="P01_01"><figcaption>#4 P01_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P08_02.jpg" alt="P08_02"><figcaption>#5 P08_02</figcaption></figure>
+</div>
+<h3>BGE-M3 + BLIP — first relevant rank 1</h3><div>
+<figure><img class="relevant" src="../data/raw_images/db/P10_05.jpg" alt="P10_05"><figcaption>#1 P10_05</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P02_03.jpg" alt="P02_03"><figcaption>#2 P02_03</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P06_02.jpg" alt="P06_02"><figcaption>#3 P06_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P05_02.jpg" alt="P05_02"><figcaption>#4 P05_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P06_03.jpg" alt="P06_03"><figcaption>#5 P06_03</figcaption></figure>
+</div>
+<h3>BGE-M3 + BM25 RRF — first relevant rank 2</h3><div>
+<figure><img class="" src="../data/raw_images/db/P05_02.jpg" alt="P05_02"><figcaption>#1 P05_02</figcaption></figure>
+<figure><img class="relevant" src="../data/raw_images/db/P10_05.jpg" alt="P10_05"><figcaption>#2 P10_05</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P08_02.jpg" alt="P08_02"><figcaption>#3 P08_02</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P02_01.jpg" alt="P02_01"><figcaption>#4 P02_01</figcaption></figure>
+<figure><img class="" src="../data/raw_images/db/P06_05.jpg" alt="P06_05"><figcaption>#5 P06_05</figcaption></figure>
+</div>
+</section>
+</html>

@@ -1,0 +1,73 @@
+{
+  "query": "A person balances on one foot with the other foot resting against the inner leg.",
+  "method": "pe-core",
+  "results": [
+    {
+      "image_id": "P07_03",
+      "image_url": "/images/db/P07_03.jpg",
+      "pose_name": "Cái cây (Tree)",
+      "channel": "Cinnamon Kennedy",
+      "video_url": "https://youtu.be/ccSjXWRycSc?si=olDqltojYw8aYPtF",
+      "timestamp": "2:08",
+      "semantic_score": 0.19047127664089203,
+      "bm25_score": 0.0,
+      "rrf_score": 0.01639344262295082,
+      "semantic_rank": 1,
+      "bm25_rank": null
+    },
+    {
+      "image_id": "P07_05",
+      "image_url": "/images/db/P07_05.jpg",
+      "pose_name": "Cái cây (Tree)",
+      "channel": "Shaaron Honeycutt",
+      "video_url": "https://youtu.be/JMD7oLVbz1o?si=v9YePuVkjBVZRQ1Z",
+      "timestamp": "8:02",
+      "semantic_score": 0.18039001524448395,
+      "bm25_score": 0.0,
+      "rrf_score": 0.016129032258064516,
+      "semantic_rank": 2,
+      "bm25_rank": null
+    },
+    {
+      "image_id": "P07_01",
+      "image_url": "/images/db/P07_01.jpg",
+      "pose_name": "Cái cây (Tree)",
+      "channel": "Mellow & Thriving",
+      "video_url": "https://youtu.be/wZqGYIL5Fr0?si=G7diZwm1lj9uOivO",
+      "timestamp": "0:10",
+      "semantic_score": 0.17600776255130768,
+      "bm25_score": 0.0,
+      "rrf_score": 0.015873015873015872,
+      "semantic_rank": 3,
+      "bm25_rank": null
+    },
+    {
+      "image_id": "P07_02",
+      "image_url": "/images/db/P07_02.jpg",
+      "pose_name": "Cái cây (Tree)",
+      "channel": "Narendra Modi",
+      "video_url": "https://youtu.be/QeYhMXJWpJg?si=7I1u1FNndVxkUqPL",
+      "timestamp": "1:15",
+      "semantic_score": 0.17379198968410492,
+      "bm25_score": 0.0,
+      "rrf_score": 0.015625,
+      "semantic_rank": 4,
+      "bm25_rank": null
+    },
+    {
+      "image_id": "P07_04",
+      "image_url": "/images/db/P07_04.jpg",
+      "pose_name": "Cái cây (Tree)",
+      "channel": "Jennifer Dixon",
+      "video_url": "https://youtu.be/3unKGRdRvPc?si=tHArJhx4hmV9GoLG",
+      "timestamp": "5:07",
+      "semantic_score": 0.1726451814174652,
+      "bm25_score": 0.0,
+      "rrf_score": 0.015384615384615385,
+      "semantic_rank": 5,
+      "bm25_rank": null
+    }
+  ],
+  "seconds_including_model_switch": 85.85314345080405,
+  "note": "Prepared paraphrase smoke example, not part of the 10-query benchmark; no new relevance labels or metric tuning."
+}

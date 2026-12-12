@@ -1,0 +1,612 @@
+{
+  "generated_at_utc": "2026-12-11T20:13:17.750873+00:00",
+  "evaluation": "10 text validation queries against 50 db images through the deployed CPU API; 5 inherited pose-label relevant images per query",
+  "caveat": "Relevance is inherited from image-query pose labels, not independently assessed against the text. Small validation set; do not generalize as competition performance.",
+  "metric_definitions": {
+    "hit_at_1": "Fraction of queries with at least one relevant image in top 1",
+    "hit_at_5": "Fraction of queries with at least one relevant image in top 5",
+    "macro_recall_at_5": "Mean fraction of each query relevant set found in top 5",
+    "mrr_at_50": "Mean reciprocal rank of the first relevant image over all 50 images"
+  },
+  "sha256": {
+    "data/validation_queries.csv": "370d5558c44ce9ee03386c6b6c788c132acbfc5f47652925a4e5d069ef1d7a2f",
+    "data/ground_truth.csv": "980db2d25ff8e2533c5dd2fddaebe25cfa871f6a456910c964cd49739a4174ab",
+    "data/captions.csv": "182427b0f87b14a97f201378ccf6e4cd7d27481b15cb06f6f30a9f7dc396e80a",
+    "data/indexes/pe-core.npz": "8f3c99722529506e735503fbcf46387e4409f5c3693ea9280b55524b187833a1",
+    "data/indexes/siglip2.npz": "f7c22d9ed8e620c53bf92c11408a82a5e20c195a99e9fb67480478ad35792199"
+  },
+  "methods": {
+    "bge-m3": {
+      "hit_at_1": 0.1,
+      "hit_at_5": 0.6,
+      "macro_recall_at_5": 0.12000000000000002,
+      "mrr_at_50": 0.32538220551378444,
+      "per_query": [
+        {
+          "query_id": "Q01",
+          "top5": [
+            "P06_02",
+            "P05_02",
+            "P02_03",
+            "P09_03",
+            "P02_05"
+          ],
+          "first_relevant_rank": 19,
+          "hits_at_5": 0,
+          "relevant_count": 5,
+          "seconds": 0.972
+        },
+        {
+          "query_id": "Q02",
+          "top5": [
+            "P06_02",
+            "P02_03",
+            "P05_02",
+            "P09_03",
+            "P10_05"
+          ],
+          "first_relevant_rank": 2,
+          "hits_at_5": 1,
+          "relevant_count": 5,
+          "seconds": 1.044
+        },
+        {
+          "query_id": "Q03",
+          "top5": [
+            "P10_05",
+            "P05_02",
+            "P10_03",
+            "P06_02",
+            "P06_03"
+          ],
+          "first_relevant_rank": 10,
+          "hits_at_5": 0,
+          "relevant_count": 5,
+          "seconds": 0.839
+        },
+        {
+          "query_id": "Q04",
+          "top5": [
+            "P05_02",
+            "P06_02",
+            "P02_03",
+            "P06_03",
+            "P03_04"
+          ],
+          "first_relevant_rank": 8,
+          "hits_at_5": 0,
+          "relevant_count": 5,
+          "seconds": 0.641
+        },
+        {
+          "query_id": "Q05",
+          "top5": [
+            "P02_03",
+            "P05_02",
+            "P09_03",
+            "P06_02",
+            "P04_04"
+          ],
+          "first_relevant_rank": 2,
+          "hits_at_5": 1,
+          "relevant_count": 5,
+          "seconds": 0.713
+        },
+        {
+          "query_id": "Q06",
+          "top5": [
+            "P05_02",
+            "P09_03",
+            "P02_03",
+            "P06_03",
+            "P07_01"
+          ],
+          "first_relevant_rank": 4,
+          "hits_at_5": 1,
+          "relevant_count": 5,
+          "seconds": 0.719
+        },
+        {
+          "query_id": "Q07",
+          "top5": [
+            "P06_02",
+            "P02_03",
+            "P05_02",
+            "P07_01",
+            "P04_04"
+          ],
+          "first_relevant_rank": 4,
+          "hits_at_5": 1,
+          "relevant_count": 5,
+          "seconds": 0.681
+        },
+        {
+          "query_id": "Q08",
+          "top5": [
+            "P05_02",
+            "P07_01",
+            "P08_05",
+            "P02_03",
+            "P09_03"
+          ],
+          "first_relevant_rank": 3,
+          "hits_at_5": 1,
+          "relevant_count": 5,
+          "seconds": 0.536
+        },
+        {
+          "query_id": "Q09",
+          "top5": [
+            "P10_05",
+            "P07_01",
+            "P02_03",
+            "P06_02",
+            "P05_02"
+          ],
+          "first_relevant_rank": 7,
+          "hits_at_5": 0,
+          "relevant_count": 5,
+          "seconds": 0.804
+        },
+        {
+          "query_id": "Q10",
+          "top5": [
+            "P10_05",
+            "P02_03",
+            "P06_02",
+            "P05_02",
+            "P06_03"
+          ],
+          "first_relevant_rank": 1,
+          "hits_at_5": 1,
+          "relevant_count": 5,
+          "seconds": 0.622
+        }
+      ]
+    },
+    "fusion": {
+      "hit_at_1": 0.2,
+      "hit_at_5": 0.7,
+      "macro_recall_at_5": 0.18,
+      "mrr_at_50": 0.40750000000000003,
+      "per_query": [
+        {
+          "query_id": "Q01",
+          "top5": [
+            "P09_03",
+            "P08_02",
+            "P02_01",
+            "P05_02",
+            "P08_01"
+          ],
+          "first_relevant_rank": 18,
+          "hits_at_5": 0,
+          "relevant_count": 5,
+          "seconds": 0.686
+        },
+        {
+          "query_id": "Q02",
+          "top5": [
+            "P09_03",
+            "P08_01",
+            "P02_01",
+            "P10_03",
+            "P02_03"
+          ],
+          "first_relevant_rank": 3,
+          "hits_at_5": 2,
+          "relevant_count": 5,
+          "seconds": 0.756
+        },
+        {
+          "query_id": "Q03",
+          "top5": [
+            "P05_02",
+            "P10_03",
+            "P10_05",
+            "P09_03",
+            "P06_03"
+          ],
+          "first_relevant_rank": 9,
+          "hits_at_5": 0,
+          "relevant_count": 5,
+          "seconds": 0.701
+        },
+        {
+          "query_id": "Q04",
+          "top5": [
+            "P09_03",
+            "P08_02",
+            "P05_02",
+            "P10_05",
+            "P06_03"
+          ],
+          "first_relevant_rank": 8,
+          "hits_at_5": 0,
+          "relevant_count": 5,
+          "seconds": 0.619
+        },
+        {
+          "query_id": "Q05",
+          "top5": [
+            "P09_03",
+            "P05_02",
+            "P08_02",
+            "P06_05",
+            "P06_03"
+          ],
+          "first_relevant_rank": 2,
+          "hits_at_5": 1,
+          "relevant_count": 5,
+          "seconds": 0.642
+        },
+        {
+          "query_id": "Q06",
+          "top5": [
+            "P05_02",
+            "P09_03",
+            "P10_03",
+            "P06_03",
+            "P06_05"
+          ],
+          "first_relevant_rank": 4,
+          "hits_at_5": 2,
+          "relevant_count": 5,
+          "seconds": 0.685
+        },
+        {
+          "query_id": "Q07",
+          "top5": [
+            "P07_01",
+            "P09_03",
+            "P08_05",
+            "P05_02",
+            "P10_05"
+          ],
+          "first_relevant_rank": 1,
+          "hits_at_5": 1,
+          "relevant_count": 5,
+          "seconds": 0.662
+        },
+        {
+          "query_id": "Q08",
+          "top5": [
+            "P05_02",
+            "P09_03",
+            "P10_03",
+            "P10_05",
+            "P08_01"
+          ],
+          "first_relevant_rank": 5,
+          "hits_at_5": 1,
+          "relevant_count": 5,
+          "seconds": 0.52
+        },
+        {
+          "query_id": "Q09",
+          "top5": [
+            "P09_03",
+            "P10_05",
+            "P08_01",
+            "P02_01",
+            "P08_02"
+          ],
+          "first_relevant_rank": 1,
+          "hits_at_5": 1,
+          "relevant_count": 5,
+          "seconds": 0.661
+        },
+        {
+          "query_id": "Q10",
+          "top5": [
+            "P05_02",
+            "P10_05",
+            "P08_02",
+            "P02_01",
+            "P06_05"
+          ],
+          "first_relevant_rank": 2,
+          "hits_at_5": 1,
+          "relevant_count": 5,
+          "seconds": 0.657
+        }
+      ]
+    },
+    "pe-core": {
+      "hit_at_1": 0.6,
+      "hit_at_5": 0.9,
+      "macro_recall_at_5": 0.5,
+      "mrr_at_50": 0.7061111111111111,
+      "per_query": [
+        {
+          "query_id": "Q01",
+          "top5": [
+            "P01_04",
+            "P01_02",
+            "P09_02",
+            "P01_03",
+            "P02_01"
+          ],
+          "first_relevant_rank": 1,
+          "hits_at_5": 3,
+          "relevant_count": 5,
+          "seconds": 82.703
+        },
+        {
+          "query_id": "Q02",
+          "top5": [
+            "P01_02",
+            "P01_04",
+            "P09_02",
+            "P02_01",
+            "P02_02"
+          ],
+          "first_relevant_rank": 4,
+          "hits_at_5": 2,
+          "relevant_count": 5,
+          "seconds": 7.831
+        },
+        {
+          "query_id": "Q03",
+          "top5": [
+            "P10_04",
+            "P10_03",
+            "P05_02",
+            "P10_01",
+            "P05_03"
+          ],
+          "first_relevant_rank": 9,
+          "hits_at_5": 0,
+          "relevant_count": 5,
+          "seconds": 3.374
+        },
+        {
+          "query_id": "Q04",
+          "top5": [
+            "P04_04",
+            "P08_01",
+            "P10_04",
+            "P03_01",
+            "P04_05"
+          ],
+          "first_relevant_rank": 1,
+          "hits_at_5": 2,
+          "relevant_count": 5,
+          "seconds": 1.984
+        },
+        {
+          "query_id": "Q05",
+          "top5": [
+            "P05_03",
+            "P05_02",
+            "P08_01",
+            "P08_02",
+            "P08_03"
+          ],
+          "first_relevant_rank": 1,
+          "hits_at_5": 2,
+          "relevant_count": 5,
+          "seconds": 1.869
+        },
+        {
+          "query_id": "Q06",
+          "top5": [
+            "P05_02",
+            "P06_02",
+            "P04_05",
+            "P06_04",
+            "P03_04"
+          ],
+          "first_relevant_rank": 2,
+          "hits_at_5": 2,
+          "relevant_count": 5,
+          "seconds": 1.82
+        },
+        {
+          "query_id": "Q07",
+          "top5": [
+            "P07_03",
+            "P07_05",
+            "P07_02",
+            "P07_01",
+            "P08_05"
+          ],
+          "first_relevant_rank": 1,
+          "hits_at_5": 4,
+          "relevant_count": 5,
+          "seconds": 1.852
+        },
+        {
+          "query_id": "Q08",
+          "top5": [
+            "P08_05",
+            "P08_02",
+            "P08_01",
+            "P07_02",
+            "P08_04"
+          ],
+          "first_relevant_rank": 1,
+          "hits_at_5": 4,
+          "relevant_count": 5,
+          "seconds": 1.851
+        },
+        {
+          "query_id": "Q09",
+          "top5": [
+            "P07_03",
+            "P08_04",
+            "P08_05",
+            "P08_02",
+            "P09_01"
+          ],
+          "first_relevant_rank": 5,
+          "hits_at_5": 1,
+          "relevant_count": 5,
+          "seconds": 1.99
+        },
+        {
+          "query_id": "Q10",
+          "top5": [
+            "P10_03",
+            "P10_01",
+            "P10_04",
+            "P10_02",
+            "P10_05"
+          ],
+          "first_relevant_rank": 1,
+          "hits_at_5": 5,
+          "relevant_count": 5,
+          "seconds": 2.561
+        }
+      ]
+    },
+    "siglip2": {
+      "hit_at_1": 0.0,
+      "hit_at_5": 0.4,
+      "macro_recall_at_5": 0.1,
+      "mrr_at_50": 0.19730861244019138,
+      "per_query": [
+        {
+          "query_id": "Q01",
+          "top5": [
+            "P08_01",
+            "P07_01",
+            "P01_05",
+            "P03_05",
+            "P07_05"
+          ],
+          "first_relevant_rank": 3,
+          "hits_at_5": 1,
+          "relevant_count": 5,
+          "seconds": 19.605
+        },
+        {
+          "query_id": "Q02",
+          "top5": [
+            "P08_01",
+            "P07_01",
+            "P10_05",
+            "P02_04",
+            "P01_05"
+          ],
+          "first_relevant_rank": 4,
+          "hits_at_5": 1,
+          "relevant_count": 5,
+          "seconds": 0.889
+        },
+        {
+          "query_id": "Q03",
+          "top5": [
+            "P07_01",
+            "P08_01",
+            "P07_05",
+            "P08_02",
+            "P10_02"
+          ],
+          "first_relevant_rank": 10,
+          "hits_at_5": 0,
+          "relevant_count": 5,
+          "seconds": 0.947
+        },
+        {
+          "query_id": "Q04",
+          "top5": [
+            "P07_01",
+            "P01_05",
+            "P08_01",
+            "P03_05",
+            "P05_04"
+          ],
+          "first_relevant_rank": 15,
+          "hits_at_5": 0,
+          "relevant_count": 5,
+          "seconds": 0.816
+        },
+        {
+          "query_id": "Q05",
+          "top5": [
+            "P07_01",
+            "P08_01",
+            "P01_05",
+            "P07_05",
+            "P08_05"
+          ],
+          "first_relevant_rank": 8,
+          "hits_at_5": 0,
+          "relevant_count": 5,
+          "seconds": 1.037
+        },
+        {
+          "query_id": "Q06",
+          "top5": [
+            "P07_01",
+            "P08_01",
+            "P07_05",
+            "P02_05",
+            "P01_05"
+          ],
+          "first_relevant_rank": 19,
+          "hits_at_5": 0,
+          "relevant_count": 5,
+          "seconds": 1.006
+        },
+        {
+          "query_id": "Q07",
+          "top5": [
+            "P08_01",
+            "P07_01",
+            "P07_05",
+            "P05_04",
+            "P01_05"
+          ],
+          "first_relevant_rank": 2,
+          "hits_at_5": 2,
+          "relevant_count": 5,
+          "seconds": 0.902
+        },
+        {
+          "query_id": "Q08",
+          "top5": [
+            "P07_01",
+            "P05_04",
+            "P08_01",
+            "P06_02",
+            "P10_02"
+          ],
+          "first_relevant_rank": 3,
+          "hits_at_5": 1,
+          "relevant_count": 5,
+          "seconds": 0.635
+        },
+        {
+          "query_id": "Q09",
+          "top5": [
+            "P07_01",
+            "P08_01",
+            "P01_05",
+            "P10_05",
+            "P05_04"
+          ],
+          "first_relevant_rank": 22,
+          "hits_at_5": 0,
+          "relevant_count": 5,
+          "seconds": 0.888
+        },
+        {
+          "query_id": "Q10",
+          "top5": [
+            "P07_01",
+            "P05_04",
+            "P04_03",
+            "P02_05",
+            "P03_05"
+          ],
+          "first_relevant_rank": 6,
+          "hits_at_5": 0,
+          "relevant_count": 5,
+          "seconds": 0.758
+        }
+      ]
+    }
+  }
+}

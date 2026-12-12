@@ -1,0 +1,51 @@
+image_id,caption,model,image_sha256
+P01_01,a man and woman doing yoga in the jungle,Salesforce/blip-image-captioning-base,94e9cbd35bc99478c30b962ec7c57203759f160ecb3bb0329f38ae64f47370ac
+P01_02,a woman doing yoga in front of a yoga wall,Salesforce/blip-image-captioning-base,7fa062e92052ba4210cb5a2be3b22cca1118f592764da0b9cdea01ee09a8ebbf
+P01_03,a woman doing yoga in the garden,Salesforce/blip-image-captioning-base,cbe7198de84e1bf452559cc204dedf082f26aff5c507163bd15aa722c7e0789c
+P01_04,a woman doing yoga in a room,Salesforce/blip-image-captioning-base,1fba8f943b43e39c5d2953a6d235d6bcddc6420a0fe5e55318023b29859b5d29
+P01_05,a man doing yoga on a blue mat,Salesforce/blip-image-captioning-base,6a3424faf213cab055b5332ded625e997dedf5d86895ee14d7ad475b138f0fb0
+P02_01,a man in a black shirt and shorts doing yoga,Salesforce/blip-image-captioning-base,159ffab46f6b62807f771b31b02a1e11af9dc9e5c189642df1799f0cdd20202d
+P02_02,a woman in a blue tank top and grey pants is doing yoga,Salesforce/blip-image-captioning-base,8d1508c7501fdf53311af2b0205d7b903e793f8967cce352a4e0cf1bc74f69cf
+P02_03,a woman in a yoga pose,Salesforce/blip-image-captioning-base,d0138040e62e3f3cde1a4d52df4354c587c0046021279fb559da0369f034eb14
+P02_04,a woman doing yoga in the garden,Salesforce/blip-image-captioning-base,c56066c960db85a4225a086656608ca7b147e2ee6a970f6a0ba96d0104d7e876
+P02_05,a woman doing squat squats in a gym,Salesforce/blip-image-captioning-base,3613fca7cccd371660276502b27ecce27d5d0c05cce55b1c8a5f436e6599451b
+P03_01,a woman doing yoga in front of a wall,Salesforce/blip-image-captioning-base,6be3f87536dc4b9327eb4fbe3d9eb13673fe25c543387e71c3f3b6d51ce96655
+P03_02,a woman doing a yoga pose on a green mat,Salesforce/blip-image-captioning-base,cd510abd850bf6dcbf970c6a20714fcb682d5892e1f0af87c35055be897ad291
+P03_03,a woman doing a yoga pose on a rug,Salesforce/blip-image-captioning-base,7c31f7f1e73206d2f62e400695d2177b6f70721257a9dbe3834550a06dd3fed3
+P03_04,a woman doing a squat on a bench,Salesforce/blip-image-captioning-base,6ab781875b45627b66ae942ebb1888073234b22ec8e851da89bfe9f63df6a86e
+P03_05,a woman doing yoga on a deck with a sign,Salesforce/blip-image-captioning-base,8b65b84e53ec095356661c75e23461b47e8359bf7b6dfc53d02ad0ac4ca019c5
+P04_01,a woman doing yoga in front of a wall,Salesforce/blip-image-captioning-base,490779740ac08ac41da51a41a46a448163229eb0b48ec87f42061b79f8fd54db
+P04_02,a woman doing a yoga pose on a mat,Salesforce/blip-image-captioning-base,8e9180ca8141ee74cf43da78e4cecc1d32637abac79a1451dca4495138f69d7a
+P04_03,a woman is doing yoga on a mat,Salesforce/blip-image-captioning-base,8a451c736350df74131ebab85f93e59a4f5785c81dcd3b6e9d8595b07877fc12
+P04_04,a man doing a yoga pose on a mat,Salesforce/blip-image-captioning-base,cfd9d6406a5f2a3370b3c24f91cda464078e95e04b98e7f09b5b79f7d5b2ef9a
+P04_05,a woman doing a yoga pose on a purple mat,Salesforce/blip-image-captioning-base,fddf48c1399c8053e6b2b9fc7f021a1241defcdaab8ee2c96f70793f38c4a861
+P05_01,two men doing yoga in an office,Salesforce/blip-image-captioning-base,64654ddfb2c443fc5962f51ed27116589301002debda158e49f75959c5cbf40e
+P05_02,a man doing push up on the floor,Salesforce/blip-image-captioning-base,a69a363fb0ded767235a6a6c8214b5498fa4a4ad11e5325742e7127fe527ca40
+P05_03,a woman doing yoga on a deck,Salesforce/blip-image-captioning-base,692ecdbd6c3fa256e05d56a8f7c5d8ca3c14c54322cce70527e447743368a7cb
+P05_04,a woman doing yoga on a blue mat,Salesforce/blip-image-captioning-base,953124c12324803fcfd461d1828db5eafa53ac07cc3f47e045d8ed85010b81f0
+P05_05,two women doing yoga on the banks of the gangra river,Salesforce/blip-image-captioning-base,ffff562b063a8ea04821623cbffe1ae8d43c05efc54546003f5e0c102de7dfa5
+P06_01,a woman doing yoga on a mat,Salesforce/blip-image-captioning-base,0fb9ff357bd9f6fe382f58adeda1298bb9d3a1a2cb71788decd2fb2f6207b3b8
+P06_02,a woman doing a plank plank plank plank plank plank plank plank plank plank plank plank plank plank plank plank plank,Salesforce/blip-image-captioning-base,c6522131c141dcdd11913de9ccdf577e24031197912b602e1339846044d68781
+P06_03,a woman doing a yoga pose in the middle of a room,Salesforce/blip-image-captioning-base,d4e13b4e1cc9c589c9896686ee23e6b4388fe6a313693a5c34671f5807093f7a
+P06_04,a woman doing plank pose on a yoga mat,Salesforce/blip-image-captioning-base,31fe46eca84b4426e149a8ce7644ab2a0206e4a3a438a93afdb0491b3ac85087
+P06_05,a woman doing yoga in a room with a view,Salesforce/blip-image-captioning-base,2774129b148c3c6de8bd22cac25d46cd21371b106beec6fe2cd2d4b4809e4483
+P07_01,a woman standing on a stair in a building,Salesforce/blip-image-captioning-base,f8aadc14baefb59bbb06506d7717b1fece2b5e54859cb4f6f82a0bb30bd0f48e
+P07_02,a woman doing yoga in a room with windows,Salesforce/blip-image-captioning-base,1f2c6109c755f878c846c9ee4140226d1805d24340a68409291a6f22f3fbebe3
+P07_03,a woman is doing yoga in a room,Salesforce/blip-image-captioning-base,e5e712964e3f7fd0cb3994a3579caed37d007113f4e9e7fc82b75df72057d3f0
+P07_04,a woman in a blue top is doing yoga,Salesforce/blip-image-captioning-base,57b47a6ad76fa19918e92fa11381ba97da91e923baf11b73f410deca2d2feff1
+P07_05,a woman doing yoga in front of a wall,Salesforce/blip-image-captioning-base,2599b5601c485ecd709b236b3bd042f6a149173d999c894339770d2df47b96b7
+P08_01,a woman in a black top and leggings stands on a yoga mat in front of a citysca,Salesforce/blip-image-captioning-base,82a0b28d9c1b52458e227c2d9fdd766709dc125e93422efb697cc65f204997e4
+P08_02,a woman doing yoga with a pole,Salesforce/blip-image-captioning-base,f52809fc2f2a17127a5f2b7e96d1b3588396875aceabf797e77d07a1ca5c9d9d
+P08_03,a man in a red shirt doing yoga,Salesforce/blip-image-captioning-base,fc689e3e27e815c3b44e3af9a2414a2698a94bb69f77884cdaf45a2275bd4b5a
+P08_04,a woman doing yoga in a garden,Salesforce/blip-image-captioning-base,093a071bcc7079f0a673c2ca14e9feda39b687a46cb1aa0fcedcd54eeed32a92
+P08_05,a woman standing on a yoga mat in a room,Salesforce/blip-image-captioning-base,faa6f5f7eee3f84130597e74b6a901d331f80ac436dd41fc992d80f291306371
+P09_01,a woman doing yoga in a room with windows,Salesforce/blip-image-captioning-base,deb6dc41701b24d5fb4ba1ab9edede66584f42e5538b50e7f44e29df5a942534
+P09_02,a woman in a black dress is doing yoga,Salesforce/blip-image-captioning-base,8525585906d6528ea1504be4f62ba1c9ab7dab44863e9d3f3eab9e7f1c0626ab
+P09_03,"a woman doing a yoga pose with the words, keep your body healthy and healthy",Salesforce/blip-image-captioning-base,583a9479f342aa858f079c31cc670f344aaa2f29ee4b991368b47a3b5e4f330c
+P09_04,a woman doing yoga on a deck,Salesforce/blip-image-captioning-base,31da5e9147e1e66a433521992561cf558329fba97a464bc1c3afe216fb42d612
+P09_05,a woman doing yoga in a gym,Salesforce/blip-image-captioning-base,1413af35b8e204da9d5853bf4a42c4a2c4b0e71a63e505c9db4fe165a2d1bfa3
+P10_01,a woman is doing yoga on a mat,Salesforce/blip-image-captioning-base,1aae32a45bc279edc93151d5ad63423d1211dc7035b688bb420bfa4679f72595
+P10_02,a woman is doing yoga in the living room,Salesforce/blip-image-captioning-base,6088234b25b2d96481ee2c5013c9a917c1ae08dc6141c7af889c366623648073
+P10_03,a woman laying on the floor in front of a fireplace,Salesforce/blip-image-captioning-base,bc9f8cf91899f2183390f75b9ff8881531aee521c6763253e7a1403be9cfb581
+P10_04,a woman doing yoga on a deck with a sign,Salesforce/blip-image-captioning-base,876376ed838dadef7f38137b56a2a4f6f4f6c5e5cbfdf4d8efbb0c8b26e08d85
+P10_05,a man laying on the ground,Salesforce/blip-image-captioning-base,581d628b677cc244dff48d09c6290c637ad76a16936cbc860745e5034d6eacbb

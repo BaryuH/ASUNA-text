@@ -1,0 +1,319 @@
+{
+  "frozen_at_utc": "2026-12-12T08:46:17.541328+00:00",
+  "methods": [
+    "pe-core",
+    "siglip2",
+    "bm25",
+    "bge-m3",
+    "fusion"
+  ],
+  "queries": [
+    {
+      "query_id": "Q01",
+      "query": "A person holds a forward lunge with the front knee bent, the back leg extended, and both arms reaching overhead."
+    },
+    {
+      "query_id": "Q02",
+      "query": "A person stands in a wide lunge with the front knee bent, the back leg straight, and both arms extended sideways at shoulder height."
+    },
+    {
+      "query_id": "Q03",
+      "query": "A person lies face down with the legs extended back and lifts the chest into a backbend with the hands on the floor."
+    },
+    {
+      "query_id": "Q04",
+      "query": "A person presses into straight arms to lift the chest into a backbend, with the legs extended behind."
+    },
+    {
+      "query_id": "Q05",
+      "query": "A person supports their weight on their hands and feet with hips lifted high, forming an inverted V with the body."
+    },
+    {
+      "query_id": "Q06",
+      "query": "A person holds the body in a straight line above the floor, supported by straight arms and toes with both legs extended back."
+    },
+    {
+      "query_id": "Q07",
+      "query": "A person balances upright on one leg with the other knee turned outward and the raised foot against the standing leg."
+    },
+    {
+      "query_id": "Q08",
+      "query": "A person stands upright with both feet on the floor and the body aligned vertically."
+    },
+    {
+      "query_id": "Q09",
+      "query": "A person stands with legs spread and straight, bending sideways over one leg with one hand reaching toward the shin and the other arm raised."
+    },
+    {
+      "query_id": "Q10",
+      "query": "A person kneels with the hips back toward the heels and the torso folded down toward the floor."
+    }
+  ],
+  "corpus_ids": [
+    "P01_01",
+    "P01_02",
+    "P01_03",
+    "P01_04",
+    "P01_05",
+    "P02_01",
+    "P02_02",
+    "P02_03",
+    "P02_04",
+    "P02_05",
+    "P03_01",
+    "P03_02",
+    "P03_03",
+    "P03_04",
+    "P03_05",
+    "P04_01",
+    "P04_02",
+    "P04_03",
+    "P04_04",
+    "P04_05",
+    "P05_01",
+    "P05_02",
+    "P05_03",
+    "P05_04",
+    "P05_05",
+    "P06_01",
+    "P06_02",
+    "P06_03",
+    "P06_04",
+    "P06_05",
+    "P07_01",
+    "P07_02",
+    "P07_03",
+    "P07_04",
+    "P07_05",
+    "P08_01",
+    "P08_02",
+    "P08_03",
+    "P08_04",
+    "P08_05",
+    "P09_01",
+    "P09_02",
+    "P09_03",
+    "P09_04",
+    "P09_05",
+    "P10_01",
+    "P10_02",
+    "P10_03",
+    "P10_04",
+    "P10_05"
+  ],
+  "truths": {
+    "text": {
+      "Q01": [
+        "P01_01",
+        "P01_04"
+      ],
+      "Q02": [
+        "P02_01",
+        "P02_03",
+        "P02_05"
+      ],
+      "Q03": [
+        "P03_01",
+        "P03_02",
+        "P03_03",
+        "P03_04",
+        "P03_05",
+        "P04_01",
+        "P04_02",
+        "P04_03",
+        "P04_04",
+        "P04_05"
+      ],
+      "Q04": [
+        "P03_03",
+        "P03_04",
+        "P03_05",
+        "P04_01",
+        "P04_02",
+        "P04_03",
+        "P04_04",
+        "P04_05"
+      ],
+      "Q05": [
+        "P05_01",
+        "P05_02",
+        "P05_03",
+        "P05_04",
+        "P05_05"
+      ],
+      "Q06": [
+        "P06_01",
+        "P06_02",
+        "P06_03",
+        "P06_04",
+        "P06_05"
+      ],
+      "Q07": [
+        "P07_01",
+        "P07_02",
+        "P07_03",
+        "P07_04",
+        "P07_05"
+      ],
+      "Q08": [
+        "P08_01",
+        "P08_02",
+        "P08_04",
+        "P08_05"
+      ],
+      "Q09": [
+        "P09_02",
+        "P09_03",
+        "P09_04",
+        "P09_05"
+      ],
+      "Q10": [
+        "P10_01",
+        "P10_02",
+        "P10_03",
+        "P10_04",
+        "P10_05"
+      ]
+    },
+    "legacy_pose": {
+      "Q01": [
+        "P01_01",
+        "P01_02",
+        "P01_03",
+        "P01_04",
+        "P01_05"
+      ],
+      "Q02": [
+        "P02_01",
+        "P02_02",
+        "P02_03",
+        "P02_04",
+        "P02_05"
+      ],
+      "Q03": [
+        "P03_01",
+        "P03_02",
+        "P03_03",
+        "P03_04",
+        "P03_05"
+      ],
+      "Q04": [
+        "P04_01",
+        "P04_02",
+        "P04_03",
+        "P04_04",
+        "P04_05"
+      ],
+      "Q05": [
+        "P05_01",
+        "P05_02",
+        "P05_03",
+        "P05_04",
+        "P05_05"
+      ],
+      "Q06": [
+        "P06_01",
+        "P06_02",
+        "P06_03",
+        "P06_04",
+        "P06_05"
+      ],
+      "Q07": [
+        "P07_01",
+        "P07_02",
+        "P07_03",
+        "P07_04",
+        "P07_05"
+      ],
+      "Q08": [
+        "P08_01",
+        "P08_02",
+        "P08_03",
+        "P08_04",
+        "P08_05"
+      ],
+      "Q09": [
+        "P09_01",
+        "P09_02",
+        "P09_03",
+        "P09_04",
+        "P09_05"
+      ],
+      "Q10": [
+        "P10_01",
+        "P10_02",
+        "P10_03",
+        "P10_04",
+        "P10_05"
+      ]
+    }
+  },
+  "sha256": {
+    "data/validation_queries.csv": "370d5558c44ce9ee03386c6b6c788c132acbfc5f47652925a4e5d069ef1d7a2f",
+    "data/text_ground_truth.csv": "0d85dc482c19cddc1903e2258f4d0116659d3f085600a111d0d9cdea4e33e910",
+    "data/text_relevance_audit.csv": "984ff9d1e4db411c36a97dc9eb2c765c11afdeb5310b61601936dd1275facba5",
+    "data/ground_truth.csv": "980db2d25ff8e2533c5dd2fddaebe25cfa871f6a456910c964cd49739a4174ab",
+    "data/sources.csv": "7930d3cdfc361a90b356cdd4b9b3cc4152a84746b0f15cbbf7b377f3decc17cf",
+    "data/captions.csv": "182427b0f87b14a97f201378ccf6e4cd7d27481b15cb06f6f30a9f7dc396e80a",
+    "data/indexes/pe-core.npz": "8f3c99722529506e735503fbcf46387e4409f5c3693ea9280b55524b187833a1",
+    "data/indexes/siglip2.npz": "f7c22d9ed8e620c53bf92c11408a82a5e20c195a99e9fb67480478ad35792199",
+    "data/raw_images/db/P01_01.jpg": "94e9cbd35bc99478c30b962ec7c57203759f160ecb3bb0329f38ae64f47370ac",
+    "data/raw_images/db/P01_02.jpg": "7fa062e92052ba4210cb5a2be3b22cca1118f592764da0b9cdea01ee09a8ebbf",
+    "data/raw_images/db/P01_03.jpg": "cbe7198de84e1bf452559cc204dedf082f26aff5c507163bd15aa722c7e0789c",
+    "data/raw_images/db/P01_04.jpg": "1fba8f943b43e39c5d2953a6d235d6bcddc6420a0fe5e55318023b29859b5d29",
+    "data/raw_images/db/P01_05.jpg": "6a3424faf213cab055b5332ded625e997dedf5d86895ee14d7ad475b138f0fb0",
+    "data/raw_images/db/P02_01.jpg": "159ffab46f6b62807f771b31b02a1e11af9dc9e5c189642df1799f0cdd20202d",
+    "data/raw_images/db/P02_02.jpg": "8d1508c7501fdf53311af2b0205d7b903e793f8967cce352a4e0cf1bc74f69cf",
+    "data/raw_images/db/P02_03.jpg": "d0138040e62e3f3cde1a4d52df4354c587c0046021279fb559da0369f034eb14",
+    "data/raw_images/db/P02_04.jpg": "c56066c960db85a4225a086656608ca7b147e2ee6a970f6a0ba96d0104d7e876",
+    "data/raw_images/db/P02_05.jpg": "3613fca7cccd371660276502b27ecce27d5d0c05cce55b1c8a5f436e6599451b",
+    "data/raw_images/db/P03_01.jpg": "6be3f87536dc4b9327eb4fbe3d9eb13673fe25c543387e71c3f3b6d51ce96655",
+    "data/raw_images/db/P03_02.jpg": "cd510abd850bf6dcbf970c6a20714fcb682d5892e1f0af87c35055be897ad291",
+    "data/raw_images/db/P03_03.jpg": "7c31f7f1e73206d2f62e400695d2177b6f70721257a9dbe3834550a06dd3fed3",
+    "data/raw_images/db/P03_04.jpg": "6ab781875b45627b66ae942ebb1888073234b22ec8e851da89bfe9f63df6a86e",
+    "data/raw_images/db/P03_05.jpg": "8b65b84e53ec095356661c75e23461b47e8359bf7b6dfc53d02ad0ac4ca019c5",
+    "data/raw_images/db/P04_01.jpg": "490779740ac08ac41da51a41a46a448163229eb0b48ec87f42061b79f8fd54db",
+    "data/raw_images/db/P04_02.jpg": "8e9180ca8141ee74cf43da78e4cecc1d32637abac79a1451dca4495138f69d7a",
+    "data/raw_images/db/P04_03.jpg": "8a451c736350df74131ebab85f93e59a4f5785c81dcd3b6e9d8595b07877fc12",
+    "data/raw_images/db/P04_04.jpg": "cfd9d6406a5f2a3370b3c24f91cda464078e95e04b98e7f09b5b79f7d5b2ef9a",
+    "data/raw_images/db/P04_05.jpg": "fddf48c1399c8053e6b2b9fc7f021a1241defcdaab8ee2c96f70793f38c4a861",
+    "data/raw_images/db/P05_01.jpg": "64654ddfb2c443fc5962f51ed27116589301002debda158e49f75959c5cbf40e",
+    "data/raw_images/db/P05_02.jpg": "a69a363fb0ded767235a6a6c8214b5498fa4a4ad11e5325742e7127fe527ca40",
+    "data/raw_images/db/P05_03.jpg": "692ecdbd6c3fa256e05d56a8f7c5d8ca3c14c54322cce70527e447743368a7cb",
+    "data/raw_images/db/P05_04.jpg": "953124c12324803fcfd461d1828db5eafa53ac07cc3f47e045d8ed85010b81f0",
+    "data/raw_images/db/P05_05.jpg": "ffff562b063a8ea04821623cbffe1ae8d43c05efc54546003f5e0c102de7dfa5",
+    "data/raw_images/db/P06_01.jpg": "0fb9ff357bd9f6fe382f58adeda1298bb9d3a1a2cb71788decd2fb2f6207b3b8",
+    "data/raw_images/db/P06_02.jpg": "c6522131c141dcdd11913de9ccdf577e24031197912b602e1339846044d68781",
+    "data/raw_images/db/P06_03.jpg": "d4e13b4e1cc9c589c9896686ee23e6b4388fe6a313693a5c34671f5807093f7a",
+    "data/raw_images/db/P06_04.jpg": "31fe46eca84b4426e149a8ce7644ab2a0206e4a3a438a93afdb0491b3ac85087",
+    "data/raw_images/db/P06_05.jpg": "2774129b148c3c6de8bd22cac25d46cd21371b106beec6fe2cd2d4b4809e4483",
+    "data/raw_images/db/P07_01.jpg": "f8aadc14baefb59bbb06506d7717b1fece2b5e54859cb4f6f82a0bb30bd0f48e",
+    "data/raw_images/db/P07_02.jpg": "1f2c6109c755f878c846c9ee4140226d1805d24340a68409291a6f22f3fbebe3",
+    "data/raw_images/db/P07_03.jpg": "e5e712964e3f7fd0cb3994a3579caed37d007113f4e9e7fc82b75df72057d3f0",
+    "data/raw_images/db/P07_04.jpg": "57b47a6ad76fa19918e92fa11381ba97da91e923baf11b73f410deca2d2feff1",
+    "data/raw_images/db/P07_05.jpg": "2599b5601c485ecd709b236b3bd042f6a149173d999c894339770d2df47b96b7",
+    "data/raw_images/db/P08_01.jpg": "82a0b28d9c1b52458e227c2d9fdd766709dc125e93422efb697cc65f204997e4",
+    "data/raw_images/db/P08_02.jpg": "f52809fc2f2a17127a5f2b7e96d1b3588396875aceabf797e77d07a1ca5c9d9d",
+    "data/raw_images/db/P08_03.jpg": "fc689e3e27e815c3b44e3af9a2414a2698a94bb69f77884cdaf45a2275bd4b5a",
+    "data/raw_images/db/P08_04.jpg": "093a071bcc7079f0a673c2ca14e9feda39b687a46cb1aa0fcedcd54eeed32a92",
+    "data/raw_images/db/P08_05.jpg": "faa6f5f7eee3f84130597e74b6a901d331f80ac436dd41fc992d80f291306371",
+    "data/raw_images/db/P09_01.jpg": "deb6dc41701b24d5fb4ba1ab9edede66584f42e5538b50e7f44e29df5a942534",
+    "data/raw_images/db/P09_02.jpg": "8525585906d6528ea1504be4f62ba1c9ab7dab44863e9d3f3eab9e7f1c0626ab",
+    "data/raw_images/db/P09_03.jpg": "583a9479f342aa858f079c31cc670f344aaa2f29ee4b991368b47a3b5e4f330c",
+    "data/raw_images/db/P09_04.jpg": "31da5e9147e1e66a433521992561cf558329fba97a464bc1c3afe216fb42d612",
+    "data/raw_images/db/P09_05.jpg": "1413af35b8e204da9d5853bf4a42c4a2c4b0e71a63e505c9db4fe165a2d1bfa3",
+    "data/raw_images/db/P10_01.jpg": "1aae32a45bc279edc93151d5ad63423d1211dc7035b688bb420bfa4679f72595",
+    "data/raw_images/db/P10_02.jpg": "6088234b25b2d96481ee2c5013c9a917c1ae08dc6141c7af889c366623648073",
+    "data/raw_images/db/P10_03.jpg": "bc9f8cf91899f2183390f75b9ff8881531aee521c6763253e7a1403be9cfb581",
+    "data/raw_images/db/P10_04.jpg": "876376ed838dadef7f38137b56a2a4f6f4f6c5e5cbfdf4d8efbb0c8b26e08d85",
+    "data/raw_images/db/P10_05.jpg": "581d628b677cc244dff48d09c6290c637ad76a16936cbc860745e5034d6eacbb",
+    "backend/search.py": "9063b5ca7d02279dc728f44a049622af91b609ff3f9340c49fb7d230b38ccb59",
+    "backend/models.py": "d8593c871648d15da462f634ba45dea8f3dbd4222fc018b9bd1e79f4d83829a1",
+    "backend/main.py": "4bea01093f3041f658f405a687dde00a25abc3da24647a1d61fa657a4ab68148",
+    "scripts/benchmark.py": "e748dbe262919d4adcb1d9dd010f3c770005bcac23edddc815bc63a67af18920"
+  },
+  "annotation": "AI-assisted visual audit of fixed existing text queries; not human gold labels. Existing queries were previously benchmarked. No claim of unseen test or original preregistration.",
+  "ranking": "Exact search over 50 database images. Top 5 retained for report; all 50 retained for MRR. Deterministic image-ID tie break.",
+  "latency": "One explicit warm-up query per method, recorded separately; 10 sequential measured requests, no repetitions. Shared CPU server; not a controlled hardware speed comparison.",
+  "fusion": "Equal-weight reciprocal rank fusion of BGE-M3 and BM25, k=60, lexical ranks only for positive BM25 scores. No tuning on reviewed labels."
+}

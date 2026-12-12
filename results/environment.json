@@ -1,0 +1,21 @@
+{
+  "python": "3.10.12",
+  "platform": "Linux-5.15.0-198-generic-x86_64-with-glibc2.35",
+  "logical_cpus": 12,
+  "retrieval_device": "cpu",
+  "cuda_used_for_queries": false,
+  "serving_cgroup": {
+    "MemoryMax": "4G",
+    "MemorySwapMax": "8G",
+    "CPUQuota": "200%"
+  },
+  "packages": {
+    "torch": "2.14.1+cpu",
+    "transformers": "4.56.2",
+    "open_clip_torch": "3.3.0",
+    "sentence-transformers": "5.7.0",
+    "numpy": "2.2.6",
+    "fastapi": "0.162.5"
+  },
+  "cpu_model": "Intel(R) Xeon(R) CPU E5-2690 0 @ 2.90GHz"
+}

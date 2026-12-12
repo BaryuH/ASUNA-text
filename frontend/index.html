@@ -3,47 +3,87 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f7f4">
-  <title>ASUNA | Tìm kiếm hình ảnh</title>
+  <meta name="theme-color" content="#faf7f2">
+  <meta name="media-base-url" content="/">
+  <title>ASUNA | Text search</title>
   <link rel="stylesheet" href="/static/styles.css">
   <script src="/static/app.js" defer></script>
+  <script src="/static/gallery.js" defer></script>
 </head>
 <body>
-  <header class="site-header">
-    <a class="wordmark" href="/" aria-label="ASUNA, trang chủ">ASUNA<span>.</span></a>
-    <span class="header-label">TEXT-TO-IMAGE RETRIEVAL</span>
-  </header>
-
-  <main class="page">
-    <section class="intro" aria-labelledby="page-title">
-      <p class="eyebrow">TÌM KIẾM BẰNG NGÔN NGỮ TỰ NHIÊN</p>
-      <h1 id="page-title">Tìm một khoảnh khắc<br><span>qua lời bạn kể.</span></h1>
-      <p class="intro-copy">Tìm theo tên tư thế, kênh hoặc ghi chú của khung hình bằng tiếng Việt hoặc tiếng Anh. Kết quả dựa trên metadata, không phân tích trực tiếp nội dung ảnh.</p>
-
-      <form id="search-form" class="search-form" role="search">
-        <label for="query">Nội dung tìm kiếm</label>
-        <div class="search-box">
-          <span class="search-icon" aria-hidden="true"></span>
-          <input id="query" name="query" type="search" placeholder="Ví dụ: tư thế chiến binh" autocomplete="off" required>
-          <button id="search-button" type="submit">Tìm kiếm <span aria-hidden="true">↗</span></button>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="ASUNA home">asuna<span>.</span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#search" data-view="search">Search</a>
+        <a href="#dataset" data-view="dataset">Dataset Gallery</a>
+      </nav>
+    </header>
+    <div class="workspace" id="search-view">
+      <aside class="sidebar" aria-label="Search controls">
+        <div class="sidebar-intro">
+          <span class="eyebrow">YOUR SEARCH</span>
+          <h1>Find your pose<span>.</span></h1>
+          <p>Start with a thought.</p>
         </div>
-        <p class="search-hint">Tìm theo ý nghĩa và từ khóa, kết hợp bằng Reciprocal Rank Fusion.</p>
-      </form>
-    </section>
-
-    <section class="results-section" aria-labelledby="results-title" aria-busy="false" id="results-section">
-      <div class="section-heading">
-        <div><p class="section-kicker">THƯ VIỆN HÌNH ẢNH</p><h2 id="results-title">Kết quả tìm kiếm</h2></div>
-        <span id="result-count" class="result-count"></span>
+        <form id="search-form" role="search">
+          <div class="query-field">
+            <label for="query">Query</label>
+            <select id="query" name="query" required disabled aria-describedby="query-text">
+              <option value="">Loading queries…</option>
+            </select>
+            <p id="query-text" class="query-text" aria-live="polite"></p>
+            <fieldset class="method-field">
+              <legend>Search methods</legend>
+              <label><input type="checkbox" name="method" value="fusion" checked> BGE-M3 + BM25 fusion</label>
+              <label><input type="checkbox" name="method" value="bge-m3"> BGE-M3 dense</label>
+              <label><input type="checkbox" name="method" value="bm25"> BM25</label>
+              <label><input type="checkbox" name="method" value="pe-core"> PE-Core</label>
+              <label><input type="checkbox" name="method" value="siglip2"> SigLIP 2 Giant</label>
+            </fieldset>
+          </div>
+          <button id="search-button" class="run-button" type="submit" disabled>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <span id="search-button-label">Run search</span>
+          </button>
+        </form>
+      </aside>
+      <main class="results" id="results-section" aria-labelledby="results-title" aria-busy="false">
+        <div class="results-heading">
+          <div><span class="eyebrow">EXPLORE</span><h2 id="results-title">Search results</h2></div>
+          <span class="mode-tag">Text search</span>
+        </div>
+        <p id="result-count" class="preview-note" aria-live="polite"></p>
+        <div id="status" class="status" role="status" aria-live="polite">
+          <p class="status-title">Chọn truy vấn Q1–Q10</p>
+          <p>Chọn query và phương pháp bên trái rồi bấm Search để so sánh kết quả.</p>
+        </div>
+        <div id="results" class="comparison-results" aria-label="Search result images"></div>
+      </main>
+    </div>
+    <main id="dataset-view" class="gallery" hidden aria-labelledby="gallery-title">
+      <div class="gallery-heading">
+        <div><span class="eyebrow">EXPLORE THE DATASET</span><h1 id="gallery-title">Dataset Gallery</h1><p id="gallery-summary" aria-live="polite">Browse images by pose and split.</p></div>
+        <label class="gallery-filter">Split
+          <select id="gallery-split">
+            <option value="all">All</option>
+            <option value="db">Database</option>
+            <option value="query">Query</option>
+          </select>
+        </label>
       </div>
-      <div id="status" class="status" role="status" aria-live="polite">
-        <span class="status-mark" aria-hidden="true">⌕</span>
-        <p class="status-title">Bắt đầu bằng một mô tả</p>
-        <p>Nhập nội dung ở trên để tìm những khung hình phù hợp trong bộ dữ liệu.</p>
+      <p id="gallery-status" class="status" role="status" aria-live="polite">Loading dataset…</p>
+      <div id="gallery-rows"></div>
+    </main>
+    <dialog id="image-preview" class="image-dialog" aria-label="Image preview">
+      <div class="preview-header">
+        <span>Image preview</span>
+        <button id="close-preview" type="button" class="close-preview" aria-label="Close preview">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m18 6-12 12M6 6l12 12"/></svg>
+        </button>
       </div>
-      <div id="results" class="results-grid"></div>
-    </section>
-  </main>
-  <footer class="site-footer"><span>ASUNA <span class="footer-dot">.</span> TEXT SEARCH</span><span>Tìm kiếm từ ngữ đến hình ảnh</span></footer>
+      <div id="preview-content"></div>
+    </dialog>
+  </div>
 </body>
 </html>
