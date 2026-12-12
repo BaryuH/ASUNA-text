@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 
 def package(root, destination):
-    required = ['README.md', 'requirements.txt', 'LICENSE', 'results/benchmark.json', 'results/protocol.json',
+    required = ['README.md', 'reproduce.md', 'requirements.txt', 'LICENSE', 'results/benchmark.json', 'results/protocol.json',
                 'results/results.md', 'results/report.html', 'results/report_vi.md', 'results/demo_5_minutes.md',
                 'results/comparison_5_methods.csv', 'results/top5.csv', 'results/summary.csv', 'results/per_query.csv', 'results/demo_live.json',
                 'results/relevance_review.md', 'results/environment.json', 'data/sources.csv', 'data/frames_plan.csv',

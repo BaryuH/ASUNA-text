@@ -2,12 +2,11 @@
 
 ## Chuẩn bị trước giờ trình bày
 
-1. Đối chiếu hai thành viên trong README với đăng ký HT2; ZIP không thực hiện việc đăng ký.
-2. Giải nén ZIP, cài requirements trong venv, bảo đảm đủ 50 ảnh DB/caption/index. Model neural phải được tải vào cache tài khoản chạy BE; không để tải hàng GB khi lên trình bày.
-3. Bật BE từ repo: `python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000`. FE cùng tiến trình tại `http://127.0.0.1:8000/`; không cần Node.
-4. Nếu dùng backend server đã triển khai, giữ terminal SSH tunnel: `ssh -L 8012:127.0.0.1:8010 USER@SERVER`; mở `http://127.0.0.1:8012/`. Không đưa mật khẩu vào slide/lệnh/file.
-5. Chọn PE-Core, chạy một câu trước ít nhất vài phút để text tower đã nạp. Lượt warm-up của lần đo mất 113.524 giây trên server dùng chung. BM25 không thay encoder đang nạp, nhưng chọn BGE-M3/SigLIP 2 có thể thay PE-Core ra khỏi bộ nhớ. Không chuyển qua lại cả ba model neural trong 5 phút.
-6. Mở sẵn `results/results.md`, `results/report.html` và ba ảnh `results/vis/Q07_five_methods.jpg`, `Q03_five_methods.jpg`, `Q09_five_methods.jpg`. Đây là bằng chứng dự phòng, không gọi việc mở kết quả lưu là tìm kiếm trực tiếp.
+1. Chuẩn bị 50 ảnh DB, caption và index theo README. Demo Q01–Q10 dùng vector có sẵn; câu tùy ý với phương pháp neural cần model trong cache tài khoản chạy BE.
+2. Bật BE từ repo: `python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000`. FE cùng tiến trình tại `http://127.0.0.1:8000/`; không cần Node.
+3. Nếu dùng backend server đã triển khai, xem hướng dẫn relay trong README.
+4. Với câu tùy ý, nạp PE-Core trước khi demo. Lượt warm-up của lần đo mất 113.524 giây trên server dùng chung. BM25 không thay encoder đang nạp, nhưng chọn BGE-M3/SigLIP 2 có thể thay PE-Core ra khỏi bộ nhớ.
+5. Mở sẵn `results/results.md`, `results/report.html` và ba ảnh `results/vis/Q07_five_methods.jpg`, `Q03_five_methods.jpg`, `Q09_five_methods.jpg`. Đây là bằng chứng dự phòng, không gọi việc mở kết quả lưu là tìm kiếm trực tiếp.
 
 ## Phân bổ thời gian
 
@@ -18,12 +17,12 @@
 | 1:10–1:45 | Giới thiệu 10 câu và bộ nhãn đối chiếu đã khóa trước lần chạy mới. Nêu Hit@5 và bảng kết quả. |
 | 1:45–2:40 | Demo câu làm tốt Q07 bằng PE-Core; mở ảnh đầu để xem nguồn. 4/5 ảnh đúng trong lần benchmark. |
 | 2:40–3:30 | Demo câu hạn chế Q03, cùng PE-Core; giải thích không có ảnh đúng top 5, ảnh đúng đầu tiên hạng 6 trong lần benchmark. |
-| 3:30–4:30 | Thử câu thầy thay đổi tại chỗ. Giữ PE-Core để không chờ load lại; đọc top 5 thật, không hứa trước kết quả. Có thể dùng paraphrase chuẩn bị dưới đây nếu cần minh họa cách sửa câu. |
+| 3:30–4:30 | Thử câu mới qua API `/api/search`; giữ PE-Core để không chờ load lại và đọc top 5 thật, không hứa trước kết quả. FE chỉ chọn Q01–Q10. |
 | 4:30–5:00 | Kết luận: PE-Core tốt nhất trên tập nhỏ; caption có thể mất hình học; Hit@5 chưa nói đủ chất lượng top 1; giới hạn nhãn và server CPU. |
 
 ## Câu làm tốt: Q07
 
-Chọn **PE-Core**, dán nguyên câu:
+Trong FE, chọn **PE-Core** và **Q07**:
 
 > A person balances upright on one leg with the other knee turned outward and the raised foot against the standing leg.
 
@@ -33,7 +32,7 @@ Nếu muốn minh họa baseline từ khóa, chọn BM25 và chạy cùng câu: 
 
 ## Câu hạn chế: Q03
 
-Chọn **PE-Core**, dán nguyên câu:
+Trong FE, chọn **PE-Core** và **Q03**:
 
 > A person lies face down with the legs extended back and lifts the chest into a backbend with the hands on the floor.
 
@@ -56,7 +55,6 @@ Nếu câu thầy yêu cầu tư thế ngoài 10 lớp, giải thích hệ thố
 - **Vì sao BM25 không thua BGE-M3 ở Hit@5?** Caption chung chung có thể mất thông tin cần tìm; ngữ nghĩa không tạo lại chi tiết ảnh đã mất. Hit@5 cũng chỉ cần một ảnh đúng, nên cần xem top 1/Precision@5/MRR và từng query.
 - **Vì sao số mới khác số cũ?** Cùng ranking được chấm hai bộ relevance. Nhãn pose cũ coi 5 ảnh cùng nhóm là đúng; nhãn text xét câu cụ thể và có thể xuyên nhóm. Không nói model “tụt/tăng” do đổi nhãn.
 - **Bộ nhãn được kiểm tra thế nào?** Nhãn được tạo tự động từ ảnh, không dùng thứ hạng cũ và chưa được người kiểm tra độc lập. Mười câu này đã dùng trong lần đánh giá trước, không phải tập kiểm thử mới.
-- **Mỗi người giải thích gì?** Gợi ý một người chuẩn bị biểu diễn, cosine, BM25/RRF; người còn lại chuẩn bị protocol, Hit@5, ca lỗi và demo. Đây là gợi ý phân chia, không phải chứng nhận ai đã làm phần nào.
 
 ## Nếu mạng/server có vấn đề
 

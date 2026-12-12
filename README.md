@@ -9,9 +9,8 @@ Tìm frame video yoga bằng **văn bản tiếng Việt hoặc tiếng Anh** tr
 | Thành viên | MSSV |
 |---|---|
 | Phạm Nguyễn Gia Huy | 24520690 |
-| Nguyễn Khánh Vi | 24521987 |
 
-Nhu cầu: người tập nhớ hình dáng một tư thế nhưng không biết tên, ví dụ “đứng một chân, chân còn lại đặt vào mặt trong chân trụ”, và muốn tìm frame cùng video hướng dẫn. Danh sách thành viên lấy theo README ASUNA; việc đăng ký nhóm HT2 không được thực hiện bởi mã nguồn này.
+Nhu cầu: người tập nhớ hình dáng một tư thế nhưng không biết tên, ví dụ “đứng một chân, chân còn lại đặt vào mặt trong chân trụ”, và muốn tìm frame cùng video hướng dẫn.
 
 ## Cách tìm kiếm
 
@@ -41,14 +40,7 @@ Caption do model sinh có thể thiếu chi tiết hoặc sai tư thế; cần k
 
 ### Lấy lại cùng bộ ảnh
 
-Cần Python 3.10+, FFmpeg trong `PATH`, kết nối Internet và có thể cần Deno cho yt-dlp. Chạy từ thư mục gốc:
-
-```bash
-python -m pip install yt-dlp pillow
-python data/collect_frames.py --preserve-metadata
-```
-
-Script dùng cùng `frames_plan.csv` và tải đoạn quanh các mốc thời gian như ASUNA, tạo `data/raw_images/db/`, `data/raw_images/query/`, `data/clips/` và `data/audio/`. `--preserve-metadata` không ghi đè bộ nguồn và đáp án đã khóa. Nếu một video không thể tải, script báo lỗi; sửa nguyên nhân rồi chạy lại. Xem thêm [data/README.md](data/README.md).
+Xem [hướng dẫn tái lập](reproduce.md) để khôi phục bộ ảnh và chuẩn bị dữ liệu. Script thu thập giữ nguyên metadata và đáp án đã khóa.
 
 ## Kết quả benchmark
 
@@ -97,7 +89,11 @@ python -m pip install -r requirements.txt
 python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000
 ```
 
-Chuẩn bị model và dữ liệu sau khi đã có 50 ảnh trong `data/raw_images/db/`:
+Với bộ ảnh đã khôi phục, demo Q01–Q10 dùng các index và vector câu truy vấn có sẵn trong `data/indexes/` cùng `data/captions.csv`; không cần chạy lại encoder để tìm kiếm các câu này. Xem [hướng dẫn tái lập](reproduce.md) để chuẩn bị dữ liệu.
+
+### Tạo lại caption và index
+
+Các lệnh sau dùng để xây dựng lại dữ liệu, chẳng hạn khi ảnh hoặc caption thay đổi:
 
 ```bash
 # Tạo 50 caption bằng BLIP; mặc định CPU.

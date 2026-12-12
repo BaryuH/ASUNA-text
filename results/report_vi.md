@@ -1,6 +1,6 @@
 # ASUNA-text — Tìm frame hướng dẫn yoga bằng câu mô tả
 
-**Môn:** CS336. **Thành viên:** Phạm Nguyễn Gia Huy (24520690), Nguyễn Khánh Vi (24521987), lấy theo README ASUNA; đối chiếu lại đăng ký nhóm HT2 khi nộp.
+**Môn:** CS336. **Sinh viên:** Phạm Nguyễn Gia Huy (24520690).
 
 ## 1. Nhu cầu thực tế và phạm vi
 
@@ -26,7 +26,7 @@ Model và quy trình được chọn trước lần chạy mới; không huấn 
 
 ## 3. Truy vấn và ground truth
 
-Mười câu tiếng Anh giữ nguyên tại `data/validation_queries.csv`. Các câu mô tả hình học tư thế thay vì chép tên lớp. Trước lần chạy mới, mỗi câu được đối chiếu với cả 50 ảnh trên bảng ảnh thu nhỏ; các trường hợp khó được xem ở độ phân giải gốc. Bước này không dùng thứ hạng tìm kiếm. `data/text_relevance_audit.csv` ghi quyết định, cờ mơ hồ và lý do cho cả 500 cặp câu–ảnh. Nhãn dương được xuất thành `data/text_ground_truth.csv`.
+Mười câu tiếng Anh giữ nguyên tại `data/validation_queries.csv`. Các câu mô tả hình học tư thế thay vì chép tên lớp. Trước lần chạy mới, nhãn được tạo tự động bằng cách đối chiếu mỗi câu với cả 50 ảnh trên bảng ảnh thu nhỏ và xem các trường hợp khó ở độ phân giải gốc. Bước này không dùng thứ hạng tìm kiếm. `data/text_relevance_audit.csv` ghi quyết định, cờ mơ hồ và lý do cho cả 500 cặp câu–ảnh. Nhãn dương được xuất thành `data/text_ground_truth.csv`.
 
 Số ảnh liên quan Q01–Q10 lần lượt là **2, 3, 10, 8, 5, 5, 5, 4, 4, 5**. Ví dụ Q03 không yêu cầu khuỷu tay gập, Q04 không yêu cầu đùi nhấc khỏi sàn: mô tả chồng lấn có thể chấp nhận ảnh ở cả nhóm Cobra và Upward-Facing Dog. Ngược lại, ảnh crop hoặc góc nhìn không cho thấy quan hệ cần thiết có thể bị đánh dấu mơ hồ và không tính đúng.
 
@@ -86,7 +86,7 @@ Chưa có kiểm định thống kê, tập đánh giá lớn, nhãn người đ
 
 ## 8. Chạy và demo
 
-Xem Usage ở README; FE được chính FastAPI phục vụ, không cần Node. BM25 chạy local với caption và 50 ảnh mà không cần model weights. Neural methods cần cache model; ZIP có index nhưng không có các GB model. Chạy benchmark mới vào thư mục riêng bằng `scripts/benchmark.py freeze/run`; không ghi đè nhãn/protocol của lần báo cáo. Dùng `demo_5_minutes.md` cho trình bày và `report.html` làm gallery bằng chứng offline.
+Xem Usage ở README; FE được chính FastAPI phục vụ, không cần Node. Demo Q01–Q10 dùng các index và vector câu truy vấn có sẵn, không cần nạp encoder khi tìm kiếm. Với câu tùy ý, phương pháp neural cần cache model; ZIP không có model weights. Chạy benchmark mới vào thư mục riêng bằng `scripts/benchmark.py freeze/run`; không ghi đè nhãn/protocol của lần báo cáo. Dùng `demo_5_minutes.md` cho trình bày và `report.html` làm gallery bằng chứng offline.
 
 ## Nguồn và bằng chứng
 
