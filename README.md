@@ -1,5 +1,7 @@
 # ASUNA-text
 
+[Báo cáo: tìm ảnh bằng mô tả](slides/index.html). Mở file HTML bằng trình duyệt từ bản repo có `data/raw_images/`; không cần backend. Dùng ←/→ để chuyển trang, N xem ghi chú và nguồn, F toàn màn hình.
+
 Tìm frame video yoga bằng **văn bản tiếng Việt hoặc tiếng Anh** trên cùng bộ dữ liệu của [ASUNA](https://github.com/BaryuH/ASUNA). Chỉ hỗ trợ truy vấn text; kho tìm kiếm là 50 ảnh `data/raw_images/db/`, không phải 10 ảnh `query/`.
 
 **Môn:** CS336 · **Đề tài:** Tìm frame hướng dẫn yoga bằng câu mô tả tư thế.
@@ -67,7 +69,7 @@ Precision@5 là trung bình số ảnh đúng / 5; Recall@5 là trung bình số
 
 Tất cả truy vấn chạy qua API CPU server dùng chung (Xeon E5-2690, giới hạn service 2 CPU). Mỗi phương pháp có một lượt warm-up riêng, sau đó đo 10 câu; median không gồm warm-up. Warm-up PE-Core mất 113.524 s, SigLIP 2 mất 35.226 s, nên cần nạp model trước demo. Index ảnh được tạo trước trên Kaggle T4; server chỉ mã hóa text. Không dùng thời gian này để kết luận tốc độ phần cứng tổng quát.
 
-### Chất liệu báo cáo
+### Báo cáo
 
 - [`results/comparison_5_methods.csv`](results/comparison_5_methods.csv): 10 câu, ID phù hợp và **5 cột top 5**.
 - [`results/benchmark.json`](results/benchmark.json): đủ 50 thứ hạng, điểm và thời gian của 50 lượt query; [`results/top5.csv`](results/top5.csv), [`results/summary.csv`](results/summary.csv), [`results/per_query.csv`](results/per_query.csv) cho bảng tính.
