@@ -86,7 +86,7 @@ Chưa có kiểm định thống kê, tập đánh giá lớn, nhãn người đ
 
 ## 8. Chạy và demo
 
-Xem Usage ở README; FE được chính FastAPI phục vụ, không cần Node. Demo Q01–Q10 dùng các index và vector câu truy vấn có sẵn, không cần nạp encoder khi tìm kiếm. Với câu tùy ý, phương pháp neural cần cache model; ZIP không có model weights. Chạy benchmark mới vào thư mục riêng bằng `scripts/benchmark.py freeze/run`; không ghi đè nhãn/protocol của lần báo cáo. Dùng `demo_5_minutes.md` cho trình bày và `report.html` làm gallery bằng chứng offline.
+Xem Usage ở README; FE được chính FastAPI phục vụ, không cần Node. Demo Q01–Q10 dùng các index và vector câu truy vấn có sẵn, không cần nạp encoder khi tìm kiếm. Với câu tùy ý, phương pháp neural cần cache model; ZIP không có model weights. Chạy benchmark mới vào thư mục riêng bằng `scripts/benchmark.py freeze/run`; không ghi đè nhãn/protocol của lần báo cáo. Mở `report.html` để xem kết quả lưu khi không có kết nối đến server.
 
 ## Nguồn và bằng chứng
 

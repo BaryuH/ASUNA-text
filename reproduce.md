@@ -10,7 +10,7 @@ Nếu đã có bộ ảnh gốc được phép sử dụng, chép hai thư mục
 Copy-Item -Recurse ../ASUNA/data/raw_images data/raw_images
 ```
 
-Trên macOS/Linux: `cp -R ../ASUNA/data/raw_images data/raw_images`. Không cần clip, âm thanh, FFmpeg hoặc model để dùng bản ảnh này với slide. Chuyển đến bước kiểm tra bên dưới.
+Trên macOS/Linux: `cp -R ../ASUNA/data/raw_images data/raw_images`. Không cần clip, âm thanh, FFmpeg hoặc model cho bước này. Chuyển đến bước kiểm tra bên dưới.
 
 ## Cách 2 — Cắt lại ảnh từ video nguồn
 

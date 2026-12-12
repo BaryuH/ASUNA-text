@@ -1,7 +1,5 @@
 # ASUNA-text
 
-[Báo cáo: tìm ảnh bằng mô tả](slides/index.html). Mở file HTML bằng trình duyệt từ bản repo có `data/raw_images/`; không cần backend. Dùng ←/→ để chuyển trang, N xem ghi chú và nguồn, F toàn màn hình.
-
 Tìm frame video yoga bằng **văn bản tiếng Việt hoặc tiếng Anh** trên cùng bộ dữ liệu của [ASUNA](https://github.com/BaryuH/ASUNA). Chỉ hỗ trợ truy vấn text; kho tìm kiếm là 50 ảnh `data/raw_images/db/`, không phải 10 ảnh `query/`.
 
 **Môn:** CS336 · **Đề tài:** Tìm frame hướng dẫn yoga bằng câu mô tả tư thế.
@@ -73,7 +71,7 @@ Tất cả truy vấn chạy qua API CPU server dùng chung (Xeon E5-2690, giớ
 
 - [`results/comparison_5_methods.csv`](results/comparison_5_methods.csv): 10 câu, ID phù hợp và **5 cột top 5**.
 - [`results/benchmark.json`](results/benchmark.json): đủ 50 thứ hạng, điểm và thời gian của 50 lượt query; [`results/top5.csv`](results/top5.csv), [`results/summary.csv`](results/summary.csv), [`results/per_query.csv`](results/per_query.csv) cho bảng tính.
-- [`results/report_vi.md`](results/report_vi.md): bản thảo báo cáo tiếng Việt; [`results/demo_5_minutes.md`](results/demo_5_minutes.md): kịch bản demo và câu hỏi kỹ thuật.
+- [`results/report_vi.md`](results/report_vi.md): bản thảo báo cáo tiếng Việt.
 - [`results/report.html`](results/report.html): gallery top 5 có đánh dấu ảnh đúng; mở local cùng thư mục `data/raw_images/`. Hình minh họa tại `results/vis/` chỉ dùng local/ZIP, không đưa lên GitHub.
 - [`results/protocol.json`](results/protocol.json), [`results/environment.json`](results/environment.json): hash đầu vào và môi trường; `results/serving_source/` lưu đúng mã server của lần đo, tách khỏi thay đổi giao diện/API đang diễn ra.
 

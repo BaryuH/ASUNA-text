@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 def package(root, destination):
     required = ['README.md', 'reproduce.md', 'requirements.txt', 'LICENSE', 'results/benchmark.json', 'results/protocol.json',
-                'results/results.md', 'results/report.html', 'results/report_vi.md', 'results/demo_5_minutes.md',
+                'results/results.md', 'results/report.html', 'results/report_vi.md',
                 'results/comparison_5_methods.csv', 'results/top5.csv', 'results/summary.csv', 'results/per_query.csv', 'results/demo_live.json',
                 'results/relevance_review.md', 'results/environment.json', 'data/sources.csv', 'data/frames_plan.csv',
                 'data/validation_queries.csv', 'data/text_ground_truth.csv', 'data/text_relevance_audit.csv',
@@ -26,6 +26,9 @@ def package(root, destination):
     required += [str(p.relative_to(root)).replace('\\', '/') for p in sorted((root / 'results/vis').glob('*.jpg'))]
     required += [str(p.relative_to(root)).replace('\\', '/') for p in sorted((root / 'data/raw_images/query').glob('*.jpg'))]
     required += [str(p.relative_to(root)).replace('\\', '/') for p in sorted((root / 'results/serving_source').rglob('*.py'))]
+    demo_script = 'results/demo_5_minutes.md'
+    if (root / demo_script).is_file():
+        required.append(demo_script)
     required = sorted(set(required))
     for name in required:
         if not (root / name).is_file():

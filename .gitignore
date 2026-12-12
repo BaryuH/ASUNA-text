@@ -15,7 +15,8 @@ venv/
 /data/embeddings/
 /data/indexes/*
 !/data/indexes/*.npz
-/slides/Kich-ban-ASUNA-text.pdf
+/slides/
 /data/.asuna-collection-pending
+/results/demo_5_minutes.md
 /results/vis/
 .DS_Store
