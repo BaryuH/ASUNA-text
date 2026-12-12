@@ -26,7 +26,7 @@ def main():
         sheet = Image.new('RGB', (1500, 1100), 'white')
         draw = ImageDraw.Draw(sheet)
         draw.text((20, 12), query_id + ' - ' + '\n'.join(textwrap.wrap(query, width=145)), fill='black', font=font)
-        draw.text((20, 70), 'Green = text-reviewed relevant; AI-assisted labels, not human gold. Same 50-image DB; fixed query.', fill='black', font=small)
+        draw.text((20, 70), 'Green = relevant under automated labels; no independent human verification. Same 50-image DB; fixed query.', fill='black', font=small)
         for row, method in enumerate(protocol['methods']):
             result = report['methods'][method]['queries'][index]
             y = 110 + row * 195

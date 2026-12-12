@@ -32,7 +32,7 @@ Caption do model sinh có thể thiếu chi tiết hoặc sai tư thế; cần k
 
 `data/validation_queries.csv` có 10 câu tiếng Anh, ban đầu được viết sau khi quan sát ảnh query ASUNA. Giữ nguyên câu và corpus khi so sánh cả năm phương pháp:
 
-- **Nhãn text dùng cho báo cáo mới:** [`data/text_ground_truth.csv`](data/text_ground_truth.csv), từ một lượt rà soát thị giác bằng AI, không đọc kết quả xếp hạng. [`data/text_relevance_audit.csv`](data/text_relevance_audit.csv) ghi đủ 500 cặp câu–ảnh, quyết định đúng/sai, cờ mơ hồ và lý do. Một câu có thể có ít hoặc nhiều hơn 5 ảnh đúng; Q03/Q04 có mô tả chồng lấn.
+- **Nhãn text dùng cho báo cáo mới:** [`data/text_ground_truth.csv`](data/text_ground_truth.csv) lấy từ một lượt gán nhãn tự động theo nội dung ảnh, không dùng thứ hạng tìm kiếm. [`data/text_relevance_audit.csv`](data/text_relevance_audit.csv) ghi đủ 500 cặp câu–ảnh, quyết định đúng/sai, cờ mơ hồ và lý do. Một câu có thể có ít hoặc nhiều hơn 5 ảnh đúng; Q03/Q04 có mô tả chồng lấn.
 - **Nhãn tư thế kế thừa:** giữ nguyên `data/ground_truth.csv`, 5 ảnh mỗi câu, để đối chiếu với lần chạy cũ. Không ghi đè đáp án ASUNA.
 
 Đây **không phải nhãn do người gán hoặc bộ test chưa từng xem**: bộ câu đã được benchmark trước đó. Nhãn text và hash dữ liệu được khóa trước lần chạy mới trong `results/protocol.json`, nhưng không thể gọi là đăng ký trước cho toàn bộ quá trình. Cần người rà lại cặp mơ hồ trước khi coi là gold standard. Chi tiết: [`results/relevance_review.md`](results/relevance_review.md).

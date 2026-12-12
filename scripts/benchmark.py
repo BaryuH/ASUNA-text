@@ -84,7 +84,7 @@ def freeze(root, output):
     protocol = {'frozen_at_utc': datetime.now(timezone.utc).isoformat(), 'methods': list(METHODS),
                 'queries': queries, 'corpus_ids': corpus, 'truths': truths,
                 'sha256': {name: digest(root / name) for name in files},
-                'annotation': 'AI-assisted visual audit of fixed existing text queries; not human gold labels. Existing queries were previously benchmarked. No claim of unseen test or original preregistration.',
+                'annotation': 'Automated visual labels for fixed text queries, without independent human verification. Existing queries were previously benchmarked. No claim of unseen test or original preregistration.',
                 'ranking': 'Exact search over 50 database images. Top 5 retained for report; all 50 retained for MRR. Deterministic image-ID tie break.',
                 'latency': 'One explicit warm-up query per method, recorded separately; 10 sequential measured requests, no repetitions. Shared CPU server; not a controlled hardware speed comparison.',
                 'fusion': 'Equal-weight reciprocal rank fusion of BGE-M3 and BM25, k=60, lexical ranks only for positive BM25 scores. No tuning on reviewed labels.'}
@@ -173,7 +173,7 @@ def render(output):
         comparison.append({**query, 'relevant_ids': ';'.join(protocol['truths']['text'][qid]),
                            **{m: ';'.join(r['image_id'] for r in report['methods'][m]['queries'][i]['ranking'][:5]) for m in METHODS}})
     write_csv(output / 'comparison_5_methods.csv', list(comparison[0]), comparison)
-    md = ['# Benchmark ASUNA-text', '', '10 fixed English queries, 50 database images. Primary relevance: AI-assisted visual text review, frozen before this run; not an unseen or human-verified test.', '',
+    md = ['# Benchmark ASUNA-text', '', '10 fixed English queries, 50 database images. Relevance uses automated visual labels frozen before this run, without independent human verification. The queries were used in an earlier evaluation.', '',
           '| Metric | ' + ' | '.join(NAMES[m] for m in METHODS) + ' |', '|---|' + '---:|' * 5]
     for label, key in [('Hit@5', 'hit_at_5'), ('Top-1', 'hit_at_1'), ('Precision@5', 'precision_at_5'), ('Recall@5', 'recall_at_5'), ('MRR@50', 'mrr_at_50')]:
         values = [report['methods'][m]['summary']['text'][key] for m in METHODS]
@@ -198,7 +198,7 @@ def render(output):
     (output / 'results.md').write_text('\n'.join(md), encoding='utf-8')
     parts = ['<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ASUNA-text benchmark</title>',
              '<style>body{font:15px system-ui;margin:24px;max-width:1500px}section{margin:40px 0}table{border-collapse:collapse;width:100%}td,th{padding:8px;border:1px solid #aaa}figure{display:inline-block;margin:4px;width:180px;vertical-align:top}img{width:176px;height:110px;object-fit:contain;border:2px solid #aaa}.relevant{border:3px solid green}figcaption{font-size:12px}h3{margin-bottom:4px}</style>',
-             '<h1>ASUNA-text: five-method evidence gallery</h1><p>10 queries / 50 DB images. AI-reviewed text labels, not human gold. Green = relevant. Existing query set, not an unseen test.</p>']
+             '<h1>ASUNA-text: five-method evidence gallery</h1><p>10 queries / 50 database images. Green marks a match under the automated relevance labels. The labels lack independent human verification; the queries are not a new test set.</p>']
     for i, q in enumerate(protocol['queries']):
         qid = q['query_id']; relevant = set(protocol['truths']['text'][qid])
         parts.append(f'<section><h2>{html.escape(qid)}: {html.escape(q["query"])}</h2><p>Relevant: {html.escape(", ".join(sorted(relevant)))}</p>')

@@ -26,11 +26,11 @@ Model và quy trình được chọn trước lần chạy mới; không huấn 
 
 ## 3. Truy vấn và ground truth
 
-Mười câu tiếng Anh giữ nguyên tại `data/validation_queries.csv`. Các câu mô tả hình học tư thế thay vì chép tên lớp. Trước lần chạy mới, một subagent AI xem cả 50 ảnh qua contact sheet và xem lại ảnh khó ở độ phân giải gốc, không đọc thứ hạng đã chạy. Có 500 quyết định câu–ảnh trong `data/text_relevance_audit.csv`, gồm relevance, cờ mơ hồ và lý do. Nhãn dương được xuất thành `data/text_ground_truth.csv`.
+Mười câu tiếng Anh giữ nguyên tại `data/validation_queries.csv`. Các câu mô tả hình học tư thế thay vì chép tên lớp. Trước lần chạy mới, mỗi câu được đối chiếu với cả 50 ảnh trên bảng ảnh thu nhỏ; các trường hợp khó được xem ở độ phân giải gốc. Bước này không dùng thứ hạng tìm kiếm. `data/text_relevance_audit.csv` ghi quyết định, cờ mơ hồ và lý do cho cả 500 cặp câu–ảnh. Nhãn dương được xuất thành `data/text_ground_truth.csv`.
 
 Số ảnh liên quan Q01–Q10 lần lượt là **2, 3, 10, 8, 5, 5, 5, 4, 4, 5**. Ví dụ Q03 không yêu cầu khuỷu tay gập, Q04 không yêu cầu đùi nhấc khỏi sàn: mô tả chồng lấn có thể chấp nhận ảnh ở cả nhóm Cobra và Upward-Facing Dog. Ngược lại, ảnh crop hoặc góc nhìn không cho thấy quan hệ cần thiết có thể bị đánh dấu mơ hồ và không tính đúng.
 
-**Giới hạn phải nói rõ:** đây là một lượt gán nhãn bằng AI, chưa được người gán độc lập hoặc phân xử. Các câu đã từng được benchmark trước đó; khóa nhãn mới trước lần chạy mới không biến bộ này thành unseen test hoặc đăng ký trước từ đầu. Đáp án pose ASUNA gốc được giữ nguyên để đối chiếu, không âm thầm thay thế. Muốn có kết luận độc lập cần người kiểm tra nhãn hoặc bộ câu mới được khóa trước mọi kết quả.
+**Giới hạn:** bộ nhãn được tạo tự động trong một lượt, chưa có người kiểm tra độc lập. Mười câu đã dùng trong lần đánh giá trước, nên khóa nhãn trước lần chạy này không biến chúng thành tập kiểm thử mới. Đáp án theo tư thế của ASUNA gốc được giữ riêng để đối chiếu. Muốn có kết luận độc lập cần kiểm tra lại nhãn hoặc dùng một bộ câu mới được khóa trước khi xem kết quả.
 
 `results/protocol.json` lưu thời điểm khóa, toàn bộ câu, hai bộ nhãn và hash của ảnh/caption/index/mã serving. `results/serving_source/` giữ bản mã thực sự dùng trên server của lần đo, vì giao diện/API đang có thay đổi riêng. Không sửa protocol để làm khớp một mã nguồn về sau.
 

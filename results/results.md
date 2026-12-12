@@ -1,6 +1,6 @@
 # Benchmark ASUNA-text
 
-10 fixed English queries, 50 database images. Primary relevance: AI-assisted visual text review, frozen before this run; not an unseen or human-verified test.
+10 fixed English queries, 50 database images. Relevance uses automated visual labels frozen before this run, without independent human verification. The queries were used in an earlier evaluation.
 
 | Metric | PE-Core bigG | SigLIP 2 Giant | BM25 + BLIP | BGE-M3 + BLIP | BGE-M3 + BM25 RRF |
 |---|---:|---:|---:|---:|---:|

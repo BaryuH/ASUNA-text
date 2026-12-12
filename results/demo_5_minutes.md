@@ -15,7 +15,7 @@
 |---|---|
 | 0:00–0:30 | Nhu cầu: nhớ hình dáng tư thế, không biết tên, muốn tìm frame/video hướng dẫn. Kho 50 ảnh, không phải tìm trên toàn YouTube. |
 | 0:30–1:10 | Giải thích 5 cột: PE-Core/SigLIP so text–ảnh; BM25/BGE-M3 so cùng caption BLIP; RRF gộp hai hạng caption. |
-| 1:10–1:45 | 10 câu và ground truth; nhãn được AI rà trực quan trước lần chạy mới, chưa phải nhãn người hoặc unseen test. Nêu Hit@5 và bảng kết quả. |
+| 1:10–1:45 | Giới thiệu 10 câu và bộ nhãn đối chiếu đã khóa trước lần chạy mới. Nêu Hit@5 và bảng kết quả. |
 | 1:45–2:40 | Demo câu làm tốt Q07 bằng PE-Core; mở ảnh đầu để xem nguồn. 4/5 ảnh đúng trong lần benchmark. |
 | 2:40–3:30 | Demo câu hạn chế Q03, cùng PE-Core; giải thích không có ảnh đúng top 5, ảnh đúng đầu tiên hạng 6 trong lần benchmark. |
 | 3:30–4:30 | Thử câu thầy thay đổi tại chỗ. Giữ PE-Core để không chờ load lại; đọc top 5 thật, không hứa trước kết quả. Có thể dùng paraphrase chuẩn bị dưới đây nếu cần minh họa cách sửa câu. |
@@ -55,7 +55,7 @@ Nếu câu thầy yêu cầu tư thế ngoài 10 lớp, giải thích hệ thố
 - **RRF có ý nghĩa gì?** Cộng nghịch đảo hạng có hằng số 60, không cộng cosine và BM25 khác thang đo. Chỉ nhánh lexical có điểm dương mới góp hạng. Điểm không phải xác suất.
 - **Vì sao BM25 không thua BGE-M3 ở Hit@5?** Caption chung chung có thể mất thông tin cần tìm; ngữ nghĩa không tạo lại chi tiết ảnh đã mất. Hit@5 cũng chỉ cần một ảnh đúng, nên cần xem top 1/Precision@5/MRR và từng query.
 - **Vì sao số mới khác số cũ?** Cùng ranking được chấm hai bộ relevance. Nhãn pose cũ coi 5 ảnh cùng nhóm là đúng; nhãn text xét câu cụ thể và có thể xuyên nhóm. Không nói model “tụt/tăng” do đổi nhãn.
-- **Ai gán nhãn?** Một AI reviewer nhìn ảnh, không xem ranking cũ; chưa được người phân xử. Bộ câu cũ đã từng benchmark nên không phải unseen test. Đây là giới hạn phải công bố.
+- **Bộ nhãn được kiểm tra thế nào?** Nhãn được tạo tự động từ ảnh, không dùng thứ hạng cũ và chưa được người kiểm tra độc lập. Mười câu này đã dùng trong lần đánh giá trước, không phải tập kiểm thử mới.
 - **Mỗi người giải thích gì?** Gợi ý một người chuẩn bị biểu diễn, cosine, BM25/RRF; người còn lại chuẩn bị protocol, Hit@5, ca lỗi và demo. Đây là gợi ý phân chia, không phải chứng nhận ai đã làm phần nào.
 
 ## Nếu mạng/server có vấn đề
